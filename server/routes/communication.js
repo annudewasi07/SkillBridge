@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const { authMiddleware } = require('../middleware/authMiddleware');
+const { authMiddleware, requireRoles } = require('../middleware/authMiddleware');
 const {
   saveCommunicationSessionInDb,
   getCommunicationSessionsFromDb,
@@ -8,6 +8,8 @@ const {
   getStudentByIdInDb,
   logUserActivityInDb
 } = require('../db/database');
+
+router.use(authMiddleware, requireRoles('STUDENT'));
 
 async function resolveStudentId(req) {
   const userId = req.user?.id || req.user?.userId;
@@ -18,8 +20,9 @@ async function resolveStudentId(req) {
     }
     if (student?.id) return student.id;
     if (req.user?.studentId) return req.user.studentId;
+    return userId;
   }
-  return req.headers['x-student-id'] || req.query?.studentId || 'default_student';
+  return null;
 }
 
 const clamp = (n, min, max) => Math.max(min, Math.min(max, Math.round(Number(n) || 0)));

@@ -23,7 +23,8 @@ import {
   Compass,
   Handshake,
   BriefcaseBusiness,
-  Trophy
+  Trophy,
+  GitBranch
 } from 'lucide-react';
 import { PathfinderLogo } from '../common/PathfinderLogo';
 
@@ -46,6 +47,7 @@ export const Sidebar: React.FC = () => {
     { id: 'mockinterview', label: 'AI Mock Interview', icon: Bot, iconColor: '#9a64d2' },
     { id: 'internships', label: 'Internship Finder', icon: BriefcaseBusiness, iconColor: '#2563eb' },
     { id: 'hackathons', label: 'Hackathon Finder', icon: Trophy, iconColor: '#d97706' },
+    { id: 'opensource', label: 'Open Source', icon: GitBranch, iconColor: '#0284c7' },
     { id: 'mentor-connect', label: 'Find a Mentor', icon: Handshake, iconColor: '#ce6a92' },
   ];
 

@@ -166,7 +166,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             setStudent(prev => ({ ...prev, ...data.student }));
           }
           const validViewsByRole: Record<UserRole, string[]> = {
-            STUDENT: ['home', 'dashboard', 'skillgap', 'roadmap', 'learn', 'practice', 'projects', 'communication', 'resume', 'mockinterview', 'opportunity', 'internships', 'hackathons', 'mentor-connect'],
+            STUDENT: ['home', 'dashboard', 'skillgap', 'roadmap', 'learn', 'practice', 'projects', 'communication', 'resume', 'mockinterview', 'opportunity', 'internships', 'hackathons', 'opensource', 'mentor-connect'],
             RECRUITER: ['recruiter', 'recruiter-interviews', 'recruiter-analytics'],
             COLLEGE: ['college'],
             MENTOR: ['mentor'],

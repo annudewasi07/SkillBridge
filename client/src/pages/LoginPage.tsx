@@ -69,11 +69,8 @@ export const LoginPage: React.FC = () => {
   const handleResetPassword = (e: React.FormEvent) => {
     e.preventDefault();
     if (!resetEmail.trim()) return;
-    setIsResetSending(true);
-    setTimeout(() => {
-      setIsResetSending(false);
-      setIsResetSent(true);
-    }, 1000);
+    setIsResetSending(false);
+    setIsResetSent(true);
   };
 
   // Real OAuth Redirect Handler for Google & GitHub
@@ -384,16 +381,16 @@ export const LoginPage: React.FC = () => {
               </p>
 
               {isResetSent ? (
-                <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-2">
-                  <MailCheck className="w-8 h-8 text-emerald-600 mx-auto" />
-                  <p className="text-xs font-bold text-emerald-800">Password Reset Email Sent!</p>
-                  <p className="text-[11px] text-emerald-700">
-                    Check <span className="font-semibold">{resetEmail}</span> for instructions.
+                <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-center space-y-2">
+                  <MailCheck className="w-8 h-8 text-amber-600 mx-auto" />
+                  <p className="text-xs font-bold text-amber-900">Self-Service Reset Unavailable</p>
+                  <p className="text-[11px] text-amber-800 leading-relaxed">
+                    Automated password-reset email delivery is not configured on this server for <span className="font-semibold">{resetEmail}</span>. Please contact your institution administrator to reset credentials, or create a new Student account if registering for the first time.
                   </p>
                   <button
                     type="button"
                     onClick={() => setShowForgotPassword(false)}
-                    className="mt-3 w-full py-2.5 rounded-xl bg-emerald-700 text-white font-bold text-xs hover:bg-emerald-800 transition-colors"
+                    className="mt-3 w-full py-2.5 rounded-xl bg-amber-700 text-white font-bold text-xs hover:bg-amber-800 transition-colors"
                   >
                     Return to Sign In
                   </button>

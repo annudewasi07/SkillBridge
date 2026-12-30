@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const { evaluateResume } = require('../services/aiService');
-const { authMiddleware } = require('../middleware/authMiddleware');
+const { authMiddleware, requireRoles } = require('../middleware/authMiddleware');
 const { 
   getResumeDataFromDb, 
   saveResumeDataInDb, 
@@ -12,6 +12,8 @@ const {
   logUserActivityInDb
 } = require('../db/database');
 
+router.use(authMiddleware, requireRoles('STUDENT'));
+
 async function resolveStudentId(req) {
   const userId = req.user?.id || req.user?.userId;
   if (userId) {
@@ -21,8 +23,9 @@ async function resolveStudentId(req) {
     }
     if (student?.id) return student.id;
     if (req.user?.studentId) return req.user.studentId;
+    return userId;
   }
-  return req.headers['x-student-id'] || req.query?.studentId || 'default_student';
+  return null;
 }
 
 // GET /api/resume (Load Saved Resume Data from SQLite)

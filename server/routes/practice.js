@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const dotenv = require('dotenv');
-const { authMiddleware } = require('../middleware/authMiddleware');
+const { authMiddleware, requireRoles } = require('../middleware/authMiddleware');
 const { saveQuizAttemptInDb, logUserActivityInDb, getStudentByUserIdInDb, getStudentByIdInDb } = require('../db/database');
 const { isCodeEmptyOrUnedited, executeStudentCode, compareOutputs } = require('../services/codeExecutionEngine');
 const { callValidatedJson, createRateLimiter, sanitizeUntrustedText, formatUntrustedBlock } = require('../services/aiClient');
@@ -18,8 +18,9 @@ async function resolveStudentId(req) {
     }
     if (student?.id) return student.id;
     if (req.user?.studentId) return req.user.studentId;
+    return userId;
   }
-  return req.headers['x-student-id'] || req.query?.studentId || 'default_student';
+  return null;
 }
 
 let GoogleGenAI;
@@ -116,6 +117,8 @@ router.get('/mcqs', (req, res) => {
 router.get('/coding', (req, res) => {
   return res.json({ problem: mockCodingProblem });
 });
+
+router.use(authMiddleware, requireRoles('STUDENT'));
 
 const { generateContentWithResilientFallback } = require('../services/aiService');
 
@@ -647,22 +650,26 @@ id, question, options (array of 4 strings), correctIndex (0..3), explanation, co
 router.post('/evaluate-mcq', authMiddleware, async (req, res) => {
   try {
     const studentId = await resolveStudentId(req);
-    const { selectedAnswers = [], questions = [], topic = "General" } = req.body;
+    const { selectedAnswers = [], questions, topic = "General" } = req.body || {};
+    if (!Array.isArray(questions) || questions.length === 0 || questions.length > 50) {
+      return res.status(400).json({ success: false, error: 'A valid questions array (1-50 items) is required.' });
+    }
     let correctCount = 0;
     const errorExplanations = [];
     const topicPerfMap = {};
 
     questions.forEach((q, idx) => {
+      const options = Array.isArray(q?.options) ? q.options : [];
       const selected = selectedAnswers[idx];
-      const isCorrect = selected === q.correctIndex;
+      const isCorrect = selected === q?.correctIndex;
       if (isCorrect) {
         correctCount++;
       } else {
         errorExplanations.push({
-          questionId: q.id || `q-${idx}`,
-          questionText: q.question,
-          yourAnswer: q.options[selected] || "Unanswered",
-          correctAnswer: q.options[q.correctIndex],
+          questionId: q?.id || `q-${idx}`,
+          questionText: q?.question || 'Question',
+          yourAnswer: options[selected] || "Unanswered",
+          correctAnswer: options[q?.correctIndex] || 'N/A',
           whyWrong: `Selected option does not align with ${topic} specifications in ${q.language || 'the selected language'}.`,
           conceptExplanation: q.explanation || "Core concept explanation for standard execution.",
           relatedRoadmapLesson: `Roadmap: Master ${topic} Deep Dive`,
@@ -715,39 +722,11 @@ router.post('/evaluate-mcq', authMiddleware, async (req, res) => {
   }
 });
 
-// POST /api/practice/submit (Legacy endpoint compatibility)
+// POST /api/practice/submit (Legacy endpoint retired to avoid fabricated pass results)
 router.post('/submit', authMiddleware, (req, res) => {
-  const { type, answers, code } = req.body;
-  if (type === 'mcq') {
-    let score = 0;
-    if (Array.isArray(answers)) {
-      answers.forEach((ans, idx) => {
-        const selected = typeof ans === 'object' ? ans.selectedIndex : ans;
-        if (selected === mockMCQs[idx]?.correctIndex) score += 1;
-      });
-    }
-    const accuracy = Math.round((score / mockMCQs.length) * 100);
-    return res.json({
-      score,
-      total: mockMCQs.length,
-      accuracy,
-      speedSeconds: 145,
-      weakTopics: accuracy < 80 ? ["SQL Databases", "TypeScript"] : [],
-      status: accuracy >= 80 ? "Passed" : "Needs Review"
-    });
-  }
-
-  const hasContent = code && code.trim().length > 20;
-  return res.json({
-    passed: hasContent,
-    testsTotal: 3,
-    testsPassed: hasContent ? 3 : 1,
-    runtimeMs: 42,
-    memoryMb: 14.2,
-    accuracy: hasContent ? 100 : 33,
-    output: hasContent
-      ? "All 3 test cases passed successfully! Clean O(N) time complexity."
-      : "Some test cases failed. Consider optimizing logic and boundary checks."
+  return res.status(410).json({
+    success: false,
+    error: 'Legacy mock practice submit has been retired. Use /api/practice/evaluate-mcq or /api/practice/evaluate-solution.'
   });
 });
 

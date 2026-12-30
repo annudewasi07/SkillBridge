@@ -30,8 +30,9 @@ async function resolveStudentId(req) {
     }
     if (student?.id) return student.id;
     if (req.user?.studentId) return req.user.studentId;
+    return userId;
   }
-  return req.headers['x-student-id'] || req.query?.studentId || 'default_student';
+  return null;
 }
 
 router.get('/learning-progress', authMiddleware, requireRoles('STUDENT'), async (req, res) => {

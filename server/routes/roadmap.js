@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const { generateRoadmap } = require('../services/aiService');
 const { getRoadmapFromDb, saveRoadmapToDb, updateRoadmapSubtopicInDb, getStudentByUserIdInDb, calculateStudentReadinessFromDb, logUserActivityInDb } = require('../db/database');
-const { authMiddleware } = require('../middleware/authMiddleware');
+const { authMiddleware, requireRoles } = require('../middleware/authMiddleware');
 const {
   getStudentAdaptiveRoadmapSignals
 } = require('../services/skillDnaService');
@@ -14,12 +14,14 @@ const { createRateLimiter } = require('../services/aiClient');
 
 const roadmapAiLimiter = createRateLimiter({ windowMs: 60000, maxRequests: 15, name: 'roadmap AI' });
 
+router.use(authMiddleware, requireRoles('STUDENT'));
+
 async function resolveStudentId(req) {
   if (req.user?.id || req.user?.userId) {
     const student = await getStudentByUserIdInDb(req.user.id || req.user.userId);
     if (student?.id) return student.id;
   }
-  return req.studentId || req.user?.id || req.query?.studentId || req.body?.studentId || req.headers['x-student-id'] || 'default_student';
+  return req.studentId || req.user?.studentId || req.user?.id || req.user?.userId || null;
 }
 
 // GET /api/roadmap — Returns saved roadmap plus live server-computed readiness & Skill DNA signals

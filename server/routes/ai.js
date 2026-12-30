@@ -1,10 +1,12 @@
 const express = require('express');
 const router = express.Router();
 const { generateAssistantResponseAI, searchLearningModulesAI } = require('../services/aiService');
-const { authMiddleware } = require('../middleware/authMiddleware');
+const { authMiddleware, requireRoles } = require('../middleware/authMiddleware');
 const { createRateLimiter } = require('../services/aiClient');
 
 const aiRouteLimiter = createRateLimiter({ windowMs: 60000, maxRequests: 25, name: 'AI assistant' });
+
+router.use(authMiddleware, requireRoles('STUDENT'));
 
 router.post('/learning-search', authMiddleware, aiRouteLimiter, async (req, res) => {
   try {
@@ -27,9 +29,12 @@ router.post('/learning-search', authMiddleware, aiRouteLimiter, async (req, res)
 
 router.post('/assistant', authMiddleware, aiRouteLimiter, async (req, res) => {
   try {
-    const { message, history, studentContext } = req.body;
-    if (!message || !message.trim()) {
+    const { message, history, studentContext } = req.body || {};
+    if (typeof message !== 'string' || !message.trim()) {
       return res.status(400).json({ success: false, error: 'Message cannot be empty' });
+    }
+    if (message.trim().length > 4000) {
+      return res.status(400).json({ success: false, error: 'Message cannot exceed 4000 characters.' });
     }
 
     const answer = await generateAssistantResponseAI({

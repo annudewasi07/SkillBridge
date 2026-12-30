@@ -29,6 +29,7 @@ const AdminPanel = React.lazy(() => import('./pages/AdminPanel').then((module) =
 const OpportunityForgePage = React.lazy(() => import('./pages/OpportunityForgePage').then((module) => ({ default: module.OpportunityForgePage })));
 const InternshipFinderPage = React.lazy(() => import('./pages/InternshipFinderPage').then((module) => ({ default: module.InternshipFinderPage })));
 const HackathonFinderPage = React.lazy(() => import('./pages/HackathonFinderPage').then((module) => ({ default: module.HackathonFinderPage })));
+const OpenSourceNavigatorPage = React.lazy(() => import('./pages/OpenSourceNavigatorPage').then((module) => ({ default: module.OpenSourceNavigatorPage })));
 const PublicProofPassport = React.lazy(() => import('./pages/PublicProofPassport').then((module) => ({ default: module.PublicProofPassport })));
 const PublicProofReview = React.lazy(() => import('./pages/PublicProofReview').then((module) => ({ default: module.PublicProofReview })));
 
@@ -112,6 +113,7 @@ const AppContent: React.FC = () => {
         'opportunity',
         'internships',
         'hackathons',
+        'opensource',
         'mentor-connect',
       ];
       if (!studentAllowed.includes(currentView)) {
@@ -159,6 +161,8 @@ const AppContent: React.FC = () => {
         return <InternshipFinderPage />;
       case 'hackathons':
         return <HackathonFinderPage />;
+      case 'opensource':
+        return <OpenSourceNavigatorPage />;
       case 'mentor-connect':
         return <MentorConnectPage />;
       case 'recruiter':

@@ -31,21 +31,27 @@ const opportunityRoutes = require('./routes/opportunity');
 const internshipsRoutes = require('./routes/internships');
 const hackathonsRoutes = require('./routes/hackathons');
 const dashboardRoutes = require('./routes/dashboard');
+const openSourceRoutes = require('./routes/openSource');
 const { startOpportunityScheduler } = require('./services/opportunityScheduler');
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = new Set((process.env.CORS_ORIGINS || process.env.FRONTEND_URL || 'http://localhost:5173')
   .split(',')
   .map((origin) => origin.trim().replace(/\/$/, ''))
   .filter(Boolean));
-app.use(cors({
-  origin(origin, callback) {
-    if (!origin || allowedOrigins.has(origin.replace(/\/$/, ''))) return callback(null, true);
-    return callback(null, false);
-  },
-  credentials: true
+app.use(cors((req, callback) => {
+  const origin = req.headers.origin;
+  if (!origin) return callback(null, { origin: true, credentials: true });
+  const normalizedOrigin = origin.replace(/\/$/, '');
+  const reqHost = req.headers.host;
+  const sameHostOrigin = reqHost && (normalizedOrigin === `http://${reqHost}` || normalizedOrigin === `https://${reqHost}`);
+  if (sameHostOrigin || allowedOrigins.has(normalizedOrigin)) {
+    return callback(null, { origin: true, credentials: true });
+  }
+  return callback(null, { origin: false, credentials: true });
 }));
 // Larger limit needed for base64 audio payloads sent to /api/interview/transcribe
 app.use(express.json({ limit: '25mb' }));
@@ -69,6 +75,7 @@ app.use('/api/opportunity', opportunityRoutes);
 app.use('/api/internships', internshipsRoutes);
 app.use('/api/hackathons', hackathonsRoutes);
 app.use('/api/dashboard', dashboardRoutes);
+app.use('/api/open-source', openSourceRoutes);
 
 // Health check
 app.get('/api/health', (req, res) => {

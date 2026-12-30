@@ -7,8 +7,10 @@ const {
   generateInterviewSummary,
   compactResumeContext
 } = require('../services/aiService');
-const { authMiddleware } = require('../middleware/authMiddleware');
+const { authMiddleware, requireRoles } = require('../middleware/authMiddleware');
 const { createRateLimiter } = require('../services/aiClient');
+
+router.use(authMiddleware, requireRoles('STUDENT'));
 
 const interviewAiLimiter = createRateLimiter({ windowMs: 60000, maxRequests: 35, name: 'interview AI' });
 
@@ -63,7 +65,8 @@ router.post('/transcribe', authMiddleware, async (req, res) => {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': `multipart/form-data; boundary=${boundary}`
       },
-      body
+      body,
+      signal: AbortSignal.timeout(15000)
     });
 
     if (!response.ok) {
@@ -75,6 +78,9 @@ router.post('/transcribe', authMiddleware, async (req, res) => {
     const data = await response.json();
     return res.json({ text: (data.text || '').trim(), engine: 'openai-whisper-1' });
   } catch (err) {
+    if (err?.name === 'TimeoutError' || err?.name === 'AbortError') {
+      return res.status(504).json({ error: 'Transcription request timed out. Please retry or use browser speech input.' });
+    }
     console.error('Transcribe route failed:', err.message);
     return res.status(500).json({ error: 'Unable to transcribe audio.' });
   }
@@ -205,8 +211,9 @@ async function resolveStudentId(req) {
     }
     if (student?.id) return student.id;
     if (req.user?.studentId) return req.user.studentId;
+    return userId;
   }
-  return req.headers['x-student-id'] || req.query?.studentId || 'default_student';
+  return null;
 }
 
 // GET /api/interview/history (Fetch authenticated student interview history)
