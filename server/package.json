@@ -6,7 +6,11 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "seed:demo-roles": "node scripts/seedDemoRoles.js"
+    "seed:demo-roles": "node scripts/seedDemoRoles.js",
+    "render-verify": "node -e \"require('sqlite3'); console.log('sqlite3 native module loaded OK')\""
+  },
+  "engines": {
+    "node": ">=20.17.0 <25.0.0"
   },
   "dependencies": {
     "@google/genai": "^1.9.0",
