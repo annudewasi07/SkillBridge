@@ -7,7 +7,9 @@
     "start": "node server.js",
     "dev": "node server.js",
     "seed:demo-roles": "node scripts/seedDemoRoles.js",
-    "render-verify": "node -e \"require('sqlite3'); console.log('sqlite3 native module loaded OK')\""
+    "postinstall": "node scripts/renderEnsureSqlite.js --auto",
+    "render-build": "npm ci && npm run render-verify",
+    "render-verify": "node scripts/renderEnsureSqlite.js --verify-only"
   },
   "engines": {
     "node": ">=20.17.0 <25.0.0"
