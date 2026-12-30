@@ -157,7 +157,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             'Authorization': `Bearer ${token}`
           }
         });
-        const data = await res.json();
+        const raw = await res.text();
+        let data: any = null;
+        try {
+          data = raw ? JSON.parse(raw) : null;
+        } catch {
+          data = null;
+        }
         if (res.ok && data && data.success && data.user) {
           setUser(data.user);
           const userRole = data.user.role as UserRole;
@@ -284,7 +290,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ email, password, role: selectedRole })
     });
-    const data = await res.json();
+    const raw = await res.text();
+    let data: any = null;
+    try {
+      data = raw ? JSON.parse(raw) : null;
+    } catch {
+      throw new Error('Unable to reach SkillBridge API server. If the backend just started waking up, please retry in a few seconds.');
+    }
     if (res.ok && data && data.success && data.user) {
       if (data.token) {
         localStorage.setItem('pathfinder_token', data.token);
@@ -316,7 +328,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ name, email, password, role: selectedRole })
     });
-    const data = await res.json();
+    const raw = await res.text();
+    let data: any = null;
+    try {
+      data = raw ? JSON.parse(raw) : null;
+    } catch {
+      throw new Error('Unable to reach SkillBridge API server. If the backend just started waking up, please retry in a few seconds.');
+    }
     if (res.ok && data && data.success && data.user) {
       if (data.token) {
         localStorage.setItem('pathfinder_token', data.token);
@@ -356,8 +374,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           'Authorization': `Bearer ${token}`
         }
       });
-      const data = await res.json();
-      if (data && data.success && data.student) {
+      const raw = await res.text();
+      const data = raw ? JSON.parse(raw) : null;
+      if (res.ok && data && data.success && data.student) {
         setStudent(prev => ({
           ...prev,
           ...data.student

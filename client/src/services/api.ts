@@ -3,7 +3,7 @@ import { Student, Skill, RoadmapStage, Project, MCQQuestion, ResumeData, Job, Co
 import { Candidate, CandidateStatus, JobDrive, JobDriveForm } from '../types/recruiter';
 import { fallbackCandidates, fallbackJobDrives } from '../data/recruiterFallback';
 
-export const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
+export const API_BASE = (import.meta.env.VITE_API_BASE_URL || '/api').trim().replace(/\/+$/, '');
 
 export interface OpportunityRequirement {
   key: string;
@@ -115,6 +115,16 @@ export async function getPublicProofPassport(token: string) {
   return fetchJson<{ success: boolean; passport: { title: string; generatedAt: string; source: string; requirements: Array<{ skill: string; state: string; sources: Array<{ type: string; title?: string; status: string }>; note: string }>; submittedProofs: Array<{ title: string; skill: string; proofUrl: string; evidenceStatus: string; submittedAt: string }> }; error?: string }>(`/opportunity/shared/${encodeURIComponent(token)}`);
 }
 
+async function parseJsonSafe<T>(res: Response): Promise<T | null> {
+  const text = await res.text();
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as T;
+  } catch {
+    return null;
+  }
+}
+
 async function fetchJson<T>(endpoint: string, options?: RequestInit): Promise<T | null> {
   try {
     const token = localStorage.getItem('pathfinder_token');
@@ -138,8 +148,10 @@ async function fetchJson<T>(endpoint: string, options?: RequestInit): Promise<T 
       return null;
     }
 
-    const payload = await res.json();
-    if (!res.ok) return payload as T;
+    const payload = await parseJsonSafe<T>(res);
+    if (!res.ok) {
+      return payload || ({ success: false, error: `Request failed with status ${res.status}.` } as unknown as T);
+    }
     return payload;
   } catch (err) {
     console.error(`[API Client Network Error] ${endpoint}:`, err);

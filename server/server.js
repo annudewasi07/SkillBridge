@@ -39,20 +39,37 @@ const app = express();
 app.set('trust proxy', 1);
 const PORT = process.env.PORT || 5000;
 
-const allowedOrigins = new Set((process.env.CORS_ORIGINS || process.env.FRONTEND_URL || 'http://localhost:5173')
+const isProduction = process.env.NODE_ENV === 'production';
+const configuredOrigins = [
+  process.env.CORS_ORIGINS,
+  process.env.FRONTEND_URL,
+  'https://skillbridge-alpha-five.vercel.app',
+  ...(isProduction ? [] : ['http://localhost:5173', 'http://localhost:5174'])
+]
+  .filter(Boolean)
+  .join(',');
+
+const allowedOrigins = new Set(configuredOrigins
   .split(',')
   .map((origin) => origin.trim().replace(/\/$/, ''))
   .filter(Boolean));
+
+const corsOptionsBase = {
+  credentials: true,
+  methods: ['GET', 'HEAD', 'PUT', 'PATCH', 'POST', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'x-auth-token']
+};
+
 app.use(cors((req, callback) => {
   const origin = req.headers.origin;
-  if (!origin) return callback(null, { origin: true, credentials: true });
+  if (!origin) return callback(null, { ...corsOptionsBase, origin: true });
   const normalizedOrigin = origin.replace(/\/$/, '');
   const reqHost = req.headers.host;
   const sameHostOrigin = reqHost && (normalizedOrigin === `http://${reqHost}` || normalizedOrigin === `https://${reqHost}`);
   if (sameHostOrigin || allowedOrigins.has(normalizedOrigin)) {
-    return callback(null, { origin: true, credentials: true });
+    return callback(null, { ...corsOptionsBase, origin: true });
   }
-  return callback(null, { origin: false, credentials: true });
+  return callback(null, { ...corsOptionsBase, origin: false });
 }));
 // Larger limit needed for base64 audio payloads sent to /api/interview/transcribe
 app.use(express.json({ limit: '25mb' }));

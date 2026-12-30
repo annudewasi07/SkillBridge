@@ -171,7 +171,9 @@ async function osFetch<T>(path: string, options?: RequestInit): Promise<T | null
       if (typeof window !== 'undefined') window.dispatchEvent(new Event('pathfinder_logout'));
       return null;
     }
-    return (await res.json()) as T;
+    const text = await res.text();
+    if (!text) return null;
+    return JSON.parse(text) as T;
   } catch {
     return null;
   }
