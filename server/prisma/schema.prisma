@@ -1,0 +1,390 @@
+// SkillBridge AI Database Schema
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  STUDENT
+  RECRUITER
+  COLLEGE
+  MENTOR
+  ADMIN
+}
+
+enum ExperienceLevel {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum JobStatus {
+  OPEN
+  CLOSED
+  DRAFT
+}
+
+enum ApplicationStatus {
+  APPLIED
+  SHORTLISTED
+  INTERVIEWING
+  OFFERED
+  REJECTED
+}
+
+model User {
+  id            String         @id @default(uuid())
+  email         String         @unique
+  passwordHash  String?
+  name          String
+  role          Role           @default(STUDENT)
+  avatarUrl     String?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  student       Student?
+  recruiter     Recruiter?
+  college       College?
+  mentor        Mentor?
+  notifications Notification[]
+}
+
+model Student {
+  id                 String           @id @default(uuid())
+  userId             String           @unique
+  user               User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  targetCareer       String           @default("Full Stack Developer")
+  experienceLevel    ExperienceLevel  @default(BEGINNER)
+  studyTimeMinutes   Int              @default(60)
+  employabilityScore Int              @default(65)
+  streakDays         Int              @default(5)
+  weeklyHours        Float            @default(12.5)
+  collegeName        String           @default("Vellore Institute of Technology")
+  branch             String           @default("Computer Science & Engineering")
+  cgpa               Float            @default(8.7)
+  graduationYear     Int              @default(2026)
+  
+  // Breakdown scores
+  skillScore         Int              @default(70)
+  projectScore       Int              @default(60)
+  resumeScore        Int              @default(75)
+  interviewScore     Int              @default(65)
+  communicationScore Int              @default(80)
+
+  skills             StudentSkill[]
+  roadmaps           Roadmap[]
+  resumes            Resume[]
+  interviews         Interview[]
+  applications       Application[]
+  assessments        Assessment[]
+  skillGapAnalyses   SkillGapAnalysis[]
+}
+
+model Skill {
+  id          String         @id @default(uuid())
+  name        String         @unique
+  category    String         // Frontend, Backend, AI, Database, DevOps, SoftSkills
+  icon        String?
+  students    StudentSkill[]
+  jobSkills   JobSkill[]
+}
+
+model StudentSkill {
+  id          String   @id @default(uuid())
+  studentId   String
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  skillId     String
+  skill       Skill    @relation(fields: [skillId], references: [id], onDelete: Cascade)
+  progress    Int      @default(0) // 0-100%
+  target      Int      @default(100)
+
+  @@unique([studentId, skillId])
+}
+
+model Roadmap {
+  id          String         @id @default(uuid())
+  studentId   String
+  student     Student        @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  title       String
+  targetRole  String
+  createdAt   DateTime       @default(now())
+  stages      RoadmapStage[]
+}
+
+model RoadmapStage {
+  id          String   @id @default(uuid())
+  roadmapId   String
+  roadmap     Roadmap  @relation(fields: [roadmapId], references: [id], onDelete: Cascade)
+  order       Int
+  title       String
+  description String
+  duration    String
+  whyNext     String
+  isCompleted Boolean  @default(false)
+  resources   Resource[]
+}
+
+model Project {
+  id          String   @id @default(uuid())
+  title       String
+  description String
+  level       String   // Beginner, Intermediate, Advanced
+  skills      String[] // Tags
+  techStack   String[]
+  githubTree  String   // JSON string of file structure
+  milestones  String[]
+}
+
+model Resource {
+  id             String        @id @default(uuid())
+  stageId        String?
+  stage          RoadmapStage? @relation(fields: [stageId], references: [id])
+  title          String
+  platform       String        // YouTube, MDN, Coursera, FreeCodeCamp
+  type           String        // Video, Doc, Course, Article
+  url            String
+  duration       String
+  difficulty     String
+}
+
+model Assessment {
+  id          String   @id @default(uuid())
+  studentId   String
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  type        String   // MCQ, Coding
+  score       Int
+  accuracy    Float
+  speedSeconds Int
+  weakTopics  String[]
+  createdAt   DateTime @default(now())
+}
+
+model Resume {
+  id             String   @id @default(uuid())
+  studentId      String
+  student        Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  personalInfo   String   // JSON string
+  education      String   // JSON string
+  skills         String   // JSON string
+  projects       String   // JSON string
+  experience     String   // JSON string
+  certifications String   // JSON string
+  achievements   String   // JSON string
+  atsScore       Int      @default(75)
+  updatedAt      DateTime @updatedAt
+}
+
+model Interview {
+  id             String   @id @default(uuid())
+  studentId      String
+  student        Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  mode           String   // HR, Technical, Behavioral
+  role           String
+  difficulty     String
+  overallScore   Int
+  techScore      Int
+  commScore      Int
+  confScore      Int
+  structScore    Int
+  qaHistory      String   // JSON string of questions & answers with feedback
+  createdAt      DateTime @default(now())
+}
+
+model Recruiter {
+  id          String   @id @default(uuid())
+  userId      String   @unique
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  companyName String
+  designation String
+  companyLogo String?
+  jobs        Job[]
+}
+
+model Job {
+  id           String        @id @default(uuid())
+  recruiterId  String
+  recruiter    Recruiter     @relation(fields: [recruiterId], references: [id], onDelete: Cascade)
+  title        String
+  location     String
+  type         String        // Full-time, Internship, Remote
+  salary       String
+  description  String
+  requiredSkills String[]
+  minCgpa      Float         @default(6.0)
+  status       JobStatus     @default(OPEN)
+  createdAt    DateTime      @default(now())
+  applications Application[]
+}
+
+model JobSkill {
+  id      String @id @default(uuid())
+  jobId   String
+  skillId String
+  skill   Skill  @relation(fields: [skillId], references: [id])
+}
+
+model Application {
+  id          String            @id @default(uuid())
+  jobId       String
+  job         Job               @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  studentId   String
+  student     Student           @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  status      ApplicationStatus @default(APPLIED)
+  appliedAt   DateTime          @default(now())
+}
+
+model College {
+  id             String   @id @default(uuid())
+  userId         String   @unique
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name           String
+  nirfRank       Int      @default(15)
+  totalStudents  Int      @default(1200)
+  placementReady Int      @default(78) // %
+}
+
+model Mentor {
+  id          String   @id @default(uuid())
+  userId      String   @unique
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  company     String
+  title       String
+  expertise   String[]
+  rating      Float    @default(4.9)
+}
+
+model Achievement {
+  id          String   @id @default(uuid())
+  studentId   String
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  title       String
+  badgeIcon   String
+  description String
+  unlockedAt  DateTime @default(now())
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     String
+  message   String
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model SkillGapAnalysis {
+  id                         String   @id @default(uuid())
+  studentId                  String
+  student                    Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  targetRole                 String
+  dreamCompany               String
+  careerCompatibility        String   // JSON string
+  readinessPrediction        String   // JSON string
+  evidenceBasedGaps          String   // JSON string
+  explainableRecommendation  String   // JSON string
+  nextBestAction             String   // JSON string
+  priorityHeatmap            String   // JSON string
+  industryDemand             String   // JSON string
+  resumeMatchSkills          String   // JSON string
+  priorityNotice             String?
+  companyWeights             String?  // JSON string
+  lastAnalyzed               String
+  createdAt                  DateTime @default(now())
+  updatedAt                  DateTime @updatedAt
+
+  @@unique([studentId, targetRole, dreamCompany])
+}
+
+model Internship {
+  id                 String   @id
+  externalId         String
+  source             String
+  sourceBoard        String
+  sourceUrl          String
+  applyUrl           String
+  company            String
+  title              String
+  department         String?
+  location           String
+  countryScope       String
+  workMode           String
+  descriptionExcerpt String?
+  skillsJson         String   @default("[]")
+  stipend            String?
+  deadline           String?
+  postedAt           String?
+  isActive           Int      @default(1)
+  fetchedAt          DateTime @default(now())
+}
+
+model StudentInternshipAction {
+  studentId    String
+  internshipId String
+  saved        Int      @default(0)
+  status       String   @default("discovered")
+  reminderAt   String?
+  notes        String?
+  appliedAt    String?
+  updatedAt    DateTime @updatedAt
+
+  @@id([studentId, internshipId])
+}
+
+model Hackathon {
+  id                   String   @id
+  externalId           String
+  source               String
+  sourceUrl            String
+  registerUrl          String
+  title                String
+  organizer            String?
+  location             String
+  regionScope          String
+  format               String
+  status               String
+  startsAt             String?
+  endsAt               String?
+  registrationDeadline String?
+  dateLabel            String?
+  themesJson           String   @default("[]")
+  skillsJson           String   @default("[]")
+  eligibilityJson      String   @default("[]")
+  prizeText            String?
+  teamSize             String?
+  registrationsCount   Int?
+  bannerUrl            String?
+  descriptionExcerpt   String?
+  isActive             Int      @default(1)
+  fetchedAt            DateTime @default(now())
+}
+
+model StudentHackathonAction {
+  studentId    String
+  hackathonId  String
+  saved        Int      @default(0)
+  status       String   @default("discovered")
+  reminderAt   String?
+  teamNote     String?
+  registeredAt String?
+  updatedAt    DateTime @updatedAt
+
+  @@id([studentId, hackathonId])
+}
+
+model OpportunityIngestionRun {
+  id           String   @id
+  kind         String
+  source       String
+  status       String
+  fetchedCount Int      @default(0)
+  activeCount  Int      @default(0)
+  errorMessage String?
+  ranAt        DateTime @default(now())
+}
+

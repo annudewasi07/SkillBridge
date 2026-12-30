@@ -1,0 +1,22 @@
+import React, { useEffect, useState } from 'react';
+import { BadgeCheck, ExternalLink, FileCheck2, LoaderCircle, ShieldCheck } from 'lucide-react';
+import { getPublicProofPassport } from '../services/api';
+
+type Passport = NonNullable<Awaited<ReturnType<typeof getPublicProofPassport>>>['passport'];
+
+export const PublicProofPassport: React.FC<{ token: string }> = ({ token }) => {
+  const [passport, setPassport] = useState<Passport | null>(null);
+  const [message, setMessage] = useState('Loading proof passport…');
+
+  useEffect(() => {
+    let active = true;
+    getPublicProofPassport(token).then((result) => {
+      if (!active) return;
+      if (result?.success) setPassport(result.passport);
+      else setMessage(result?.error || 'This proof passport is unavailable or has been revoked.');
+    });
+    return () => { active = false; };
+  }, [token]);
+
+  return <main className="min-h-screen bg-slate-950 px-4 py-12 text-slate-900"><div className="mx-auto max-w-3xl"><div className="mb-6 flex items-center gap-3 text-white"><div className="grid h-10 w-10 place-items-center rounded-xl bg-blue-500"><BadgeCheck className="h-5 w-5" /></div><div><p className="text-sm font-black">SkillBridge</p><p className="text-[10px] text-slate-400">Public proof passport</p></div></div>{passport ? <article className="overflow-hidden rounded-3xl bg-white shadow-2xl"><div className="bg-gradient-to-r from-blue-800 to-cyan-700 p-7 text-white sm:p-9"><p className="flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.18em] text-cyan-100"><ShieldCheck className="h-4 w-4" /> Evidence snapshot</p><h1 className="mt-3 text-3xl font-black tracking-tight">{passport.title}</h1><p className="mt-2 text-xs text-blue-100">Created {new Date(passport.generatedAt).toLocaleDateString()} · {passport.source}</p></div><div className="space-y-7 p-6 sm:p-9"><section><h2 className="text-lg font-black">Role requirements and evidence status</h2><div className="mt-3 space-y-2">{passport.requirements.map((item) => <div key={item.skill} className="rounded-xl border border-slate-200 p-3.5"><div className="flex flex-wrap items-center justify-between gap-2"><p className="text-sm font-bold text-slate-900">{item.skill}</p><span className={`rounded-full border px-2.5 py-1 text-[9px] font-bold ${item.state === 'project-evidence' ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : item.state === 'profile-claim' ? 'border-amber-200 bg-amber-50 text-amber-800' : 'border-slate-200 bg-slate-100 text-slate-600'}`}>{item.state === 'project-evidence' ? 'Project record' : item.state === 'profile-claim' ? 'Profile claim' : 'Evidence gap'}</span></div><p className="mt-1 text-[10px] leading-5 text-slate-500">{item.note}</p>{item.sources.map((source, index) => <p key={`${source.type}-${index}`} className="mt-1 text-[10px] text-slate-500">{source.type}{source.title ? ` · ${source.title}` : ''} · {source.status}</p>)}</div>)}</div></section><section><h2 className="flex items-center gap-2 text-lg font-black"><FileCheck2 className="h-4 w-4 text-blue-700" /> Submitted work samples</h2>{passport.submittedProofs.length ? <div className="mt-3 space-y-2">{passport.submittedProofs.map((proof, index) => <div key={`${proof.title}-${index}`} className="flex flex-col gap-2 rounded-xl border border-slate-200 p-3.5 sm:flex-row sm:items-center sm:justify-between"><div><p className="text-sm font-bold text-slate-900">{proof.title}</p><p className="mt-1 text-[10px] text-slate-500">{proof.skill} · {proof.evidenceStatus}</p></div>{proof.proofUrl && <a href={proof.proofUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-700">Open work <ExternalLink className="h-3.5 w-3.5" /></a>}</div>)}</div> : <p className="mt-2 text-sm text-slate-500">No work samples were included in this snapshot.</p>}</section><div className="rounded-xl bg-amber-50 p-4 text-xs leading-5 text-amber-900">This passport shows student-provided information. SkillBridge has not independently verified links or certified skills. Review each work sample directly.</div></div></article> : <div className="rounded-2xl border border-white/10 bg-white p-8 text-center text-sm text-slate-600"><LoaderCircle className="mx-auto mb-3 h-5 w-5 animate-spin text-blue-600" />{message}</div>}<p className="mt-5 text-center text-[10px] text-slate-500">The owner can revoke this public link at any time.</p></div></main>;
+};

@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, sans-serif;
+  --color-dark-navy: #0c1e3d;
+  --color-[#0c1e3d]: #0c1e3d;
+  --color-[#3b5998]: #3b5998;
+  --color-primary: #0c1e3d;
+  --color-secondary: #3b5998;
+  --color-accent: #2563eb;
+}
+
+@layer base {
+  body {
+    background-color: #f0f7ff;
+    color: #0c1e3d;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    overflow-x: hidden;
+    selection-background-color: #2563eb;
+    selection-color: #ffffff;
+  }
+}
+
+/* GLOBAL UI FIX: Remove unwanted text insertion caret on non-editable elements */
+:not(input):not(textarea):not([contenteditable="true"]) {
+  caret-color: transparent !important;
+}
+
+input, textarea, [contenteditable="true"] {
+  caret-color: auto !important;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Shared dimensional finish for Lucide icons throughout the app. The layered
+   highlights and colored extrusion preserve each icon's semantic color. */
+svg.lucide {
+  filter:
+    drop-shadow(0 1px 0 color-mix(in srgb, currentColor 42%, white))
+    drop-shadow(0 2px 0 color-mix(in srgb, currentColor 28%, transparent))
+    drop-shadow(0 4px 3px color-mix(in srgb, currentColor 22%, transparent));
+  transition: filter 180ms ease, transform 180ms ease;
+}
+
+button:hover > svg.lucide,
+button:hover svg.lucide {
+  filter:
+    drop-shadow(0 1px 0 color-mix(in srgb, currentColor 48%, white))
+    drop-shadow(0 2px 0 color-mix(in srgb, currentColor 32%, transparent))
+    drop-shadow(0 5px 4px color-mix(in srgb, currentColor 30%, transparent));
+}
+
+.interest-icon-3d {
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85), 0 3px 0 rgba(48, 91, 160, 0.18), 0 7px 10px rgba(37, 99, 235, 0.22);
+  transform: translateY(-1px);
+  filter: saturate(1.15);
+}
+
+/* Raised, jewel-toned icon pods for the primary feature tiles. */
+.feature-icon-pod {
+  position: relative;
+  isolation: isolate;
+  transform: perspective(500px) rotateX(8deg) translateY(-1px);
+  transform-style: preserve-3d;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.48),
+    inset 0 -2px 0 rgba(12, 30, 61, 0.16),
+    0 8px 14px -7px var(--feature-icon-shadow, rgba(37, 99, 235, 0.65));
+  transition: transform 220ms cubic-bezier(0.2, 0.75, 0.25, 1), box-shadow 220ms ease;
+}
+
+.feature-icon-pod::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.32), transparent 54%);
+  pointer-events: none;
+}
+
+.feature-icon-pod::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 4px;
+  right: 4px;
+  top: calc(100% - 3px);
+  height: 7px;
+  border-radius: 0 0 12px 12px;
+  background: color-mix(in srgb, var(--feature-icon-shadow, #2563eb) 72%, #172554);
+  opacity: 0.78;
+  filter: brightness(0.8);
+}
+
+.feature-icon-pod--blue { --feature-icon-shadow: rgba(37, 99, 235, 0.7); }
+.feature-icon-pod--violet { --feature-icon-shadow: rgba(139, 92, 246, 0.72); }
+.feature-icon-pod--teal { --feature-icon-shadow: rgba(20, 184, 166, 0.72); }
+.feature-icon-pod--amber { --feature-icon-shadow: rgba(245, 158, 11, 0.7); }
+.feature-icon-pod--rose { --feature-icon-shadow: rgba(244, 63, 94, 0.7); }
+
+.group:hover .feature-icon-pod {
+  transform: perspective(500px) rotateX(4deg) translateY(-3px) scale(1.05);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.56),
+    inset 0 -2px 0 rgba(12, 30, 61, 0.16),
+    0 12px 20px -7px var(--feature-icon-shadow, rgba(37, 99, 235, 0.75));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg.lucide,
+  .feature-icon-pod {
+    transition: none;
+  }
+}
+
+/* Glassmorphism Light Styles */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(219, 234, 254, 0.7);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(219, 234, 254, 0.8);
+  box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.05);
+}
+
+.glass-dark {
+  background: #0c1e3d;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+/* Glowing Border Effect */
+.glow-blue {
+  box-shadow: 0 0 25px -5px rgba(37, 99, 235, 0.2);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 25px -5px rgba(59, 130, 246, 0.2);
+}
+
+/* Animations */
+@keyframes blob-float {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -40px) scale(1.05);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.95);
+  }
+}
+
+.animate-blob {
+  animation: blob-float 12s ease-in-out infinite;
+}
+
+.animate-blob-delayed {
+  animation: blob-float 15s ease-in-out 3s infinite;
+}
+
+/* Infinite Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f7ff;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 235, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.4);
+}
+
+/* Apple-style smooth transitions */
+.transition-apple {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ── Splash hero: mascot waving arm ──────────────────────────────────────── */
+@keyframes mascot-wave {
+  0%,  100% { transform: rotate(0deg); }
+  20%        { transform: rotate(-28deg); }
+  40%        { transform: rotate(14deg); }
+  60%        { transform: rotate(-22deg); }
+  80%        { transform: rotate(10deg); }
+}
+
+.mascot-wave {
+  animation: mascot-wave 2.4s ease-in-out 1s infinite;
+  transform-box: fill-box;
+}
+
+/* ── Splash hero: floating particle dots ─────────────────────────────────── */
+@keyframes particle-float {
+  0%,  100% { transform: translateY(0px);   opacity: 0.55; }
+  50%        { transform: translateY(-18px); opacity: 0.9;  }
+}
+
+.splash-particle {
+  animation: particle-float linear infinite;
+}
+
+/* ── Splash hero: sparkle twinkle ────────────────────────────────────────── */
+@keyframes sparkle-pulse {
+  0%,  100% { opacity: 0.3;  transform: scale(0.85); }
+  50%        { opacity: 1;    transform: scale(1.15); }
+}
+
+.mascot-sparkle {
+  animation: sparkle-pulse 2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}

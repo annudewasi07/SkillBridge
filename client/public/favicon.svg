@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="board" x1="20" y1="18" x2="104" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70DDF2"/><stop offset=".42" stop-color="#278FE7"/><stop offset="1" stop-color="#17458F"/>
+    </linearGradient>
+    <linearGradient id="crown" x1="40" y1="55" x2="88" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3C99E5"/><stop offset=".52" stop-color="#1769C0"/><stop offset="1" stop-color="#12366F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="106" y1="42" x2="119" y2="91" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0B3"/><stop offset=".5" stop-color="#F6B94E"/><stop offset="1" stop-color="#D98231"/>
+    </linearGradient>
+    <filter id="shadow" x="2" y="7" width="124" height="116" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#123D73" flood-opacity=".26"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M33 50 64 65 95 50v27c0 13-14 23-31 23S33 90 33 77V50Z" fill="#0F3979" opacity=".5" transform="translate(0 3)"/>
+    <path d="M34 49 64 64 94 49v27c0 12-13 21-30 21S34 88 34 76V49Z" fill="url(#crown)" stroke="#B7E8FF" stroke-width="1.5"/>
+    <path d="M39 73c12 8 38 8 50 0" stroke="#7EDBED" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+    <path d="M64 12 119 39 64 68 9 39 64 12Z" fill="#102F68" opacity=".44" transform="translate(0 4)"/>
+    <path d="M64 9 119 36 64 64 9 36 64 9Z" fill="url(#board)" stroke="#E1F9FF" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M64 11v52L11 36 64 11Z" fill="#0B4B9B" fill-opacity=".16"/>
+    <path d="m24 36 40 19 40-19" stroke="#FFF" stroke-opacity=".54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m27 32 29-14" stroke="#FFF" stroke-opacity=".5" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M116 37c5 14 4 23-1 31" stroke="#FFF3CC" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M116 39c4 13 3 21-2 29M115 66v20m-5-18 1 16m9-17-1 16" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="115" cy="66" r="3.1" fill="#FFF2C3" stroke="#D89339" stroke-width=".8"/>
+  </g>
+</svg>

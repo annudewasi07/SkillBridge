@@ -1,0 +1,2900 @@
+{
+  "ai / machine learning": {
+    "title": "AI Adaptive Placement Roadmap — AI / Machine Learning",
+    "targetRole": "AI / Machine Learning",
+    "skillLevel": "Intermediate",
+    "weeklyStudyHours": 18,
+    "stages": [
+      {
+        "id": "stage-1",
+        "stageNumber": 1,
+        "title": "Python for Data Science & Version Control Fundamentals",
+        "status": "Current",
+        "description": "This stage builds a strong foundation in Python programming, essential for AI/ML, and introduces fundamental Git and GitHub concepts for effective version control and collaboration.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "72 Hours",
+        "skillsGained": [
+          "Python Programming",
+          "Object-Oriented Programming (OOP)",
+          "Data Structures & Algorithms",
+          "Git Version Control",
+          "GitHub Collaboration",
+          "Command Line Interface (CLI)"
+        ],
+        "prerequisites": "Basic understanding of programming logic (from JavaScript, SQL), comfort with command-line operations.",
+        "industryRelevance": "Python is the backbone of almost all AI/ML development. Git and GitHub are non-negotiable for professional software development teams and open-source contributions.",
+        "whyItMatters": "Mastering Python allows you to write efficient code for data manipulation and model building. Git ensures your projects are well-managed, collaborative, and your changes are tracked and reversible.",
+        "subtopics": [
+          {
+            "id": "st-1-1",
+            "title": "Python Crash Course (Syntax, Data Types, Control Flow)",
+            "completed": true
+          },
+          {
+            "id": "st-1-2",
+            "title": "Functions, Modules, and Packages in Python",
+            "completed": true
+          },
+          {
+            "id": "st-1-3",
+            "title": "Object-Oriented Programming (OOP) in Python",
+            "completed": true
+          },
+          {
+            "id": "st-1-4",
+            "title": "Basic Data Structures (Lists, Tuples, Dictionaries, Sets)",
+            "completed": true
+          },
+          {
+            "id": "st-1-5",
+            "title": "Introduction to Algorithms (Searching, Sorting)",
+            "completed": true
+          },
+          {
+            "id": "st-1-6",
+            "title": "Git Basics: init, clone, status, add, commit, push, pull",
+            "completed": true
+          },
+          {
+            "id": "st-1-7",
+            "title": "Commit Hygiene: Writing good commit messages, using .gitignore",
+            "completed": true
+          },
+          {
+            "id": "st-1-8",
+            "title": "GitHub: Remote repositories, pull requests (basic concept)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1-1",
+            "title": "Automate the Boring Stuff with Python",
+            "type": "Book",
+            "url": "https://automatetheboringstuff.com/",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r1-2",
+            "title": "Codecademy: Learn Python 3 (Sections 1-4)",
+            "type": "Practice",
+            "url": "https://www.codecademy.com/learn/learn-python-3",
+            "durationOrSize": "25 hours"
+          },
+          {
+            "id": "r1-3",
+            "title": "W3Schools Python Tutorial",
+            "type": "Docs",
+            "url": "https://www.w3schools.com/python/",
+            "durationOrSize": "Reference"
+          },
+          {
+            "id": "r1-4",
+            "title": "Pro Git Book (Chapters 1-3)",
+            "type": "Docs",
+            "url": "https://git-scm.com/book/en/v2",
+            "durationOrSize": "10 hours"
+          },
+          {
+            "id": "r1-5",
+            "title": "GitHub Learning Lab: Introduction to GitHub",
+            "type": "Practice",
+            "url": "https://lab.github.com/githubtraining/introduction-to-github",
+            "durationOrSize": "4 hours"
+          }
+        ],
+        "project": {
+          "title": "Python Command-Line Tool with Git Integration",
+          "difficulty": "Intermediate",
+          "estimatedHours": "12 Hours",
+          "skills": [
+            "Python Programming",
+            "Git",
+            "OOP"
+          ],
+          "deliverables": [
+            "A Python script that takes command-line arguments (e.g., file path, operation type).",
+            "Utilizes a class structure for organizing functions.",
+            "Commits related code changes with clear, concise commit messages.",
+            "Hosted on GitHub with a proper README.md."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary difference between a list and a tuple in Python?",
+            "options": [
+              "Lists are mutable, tuples are immutable",
+              "Tuples are mutable, lists are immutable",
+              "Lists can store different data types, tuples cannot",
+              "Tuples are more memory-efficient than lists"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      {
+        "id": "stage-2",
+        "stageNumber": 2,
+        "title": "Mathematical Foundations & Data Manipulation with NumPy/Pandas",
+        "status": "Upcoming",
+        "description": "This stage delves into the crucial mathematical concepts underlying AI/ML algorithms and equips you with powerful libraries (NumPy, Pandas) for efficient data handling and analysis.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "90 Hours",
+        "skillsGained": [
+          "Linear Algebra",
+          "Calculus (basic)",
+          "Probability & Statistics",
+          "NumPy",
+          "Pandas",
+          "Data Cleaning",
+          "Data Transformation",
+          "Git Branching"
+        ],
+        "prerequisites": "Solid grasp of Python fundamentals and basic Git commands.",
+        "industryRelevance": "A deep understanding of the math behind ML algorithms is crucial for debugging, optimizing, and designing new models. NumPy and Pandas are indispensable for any data-driven role.",
+        "whyItMatters": "This stage provides the analytical tools to understand how ML models work and the practical tools to prepare and explore data, which consumes a significant portion of an ML engineer's time.",
+        "subtopics": [
+          {
+            "id": "st-2-1",
+            "title": "Linear Algebra for ML (Vectors, Matrices, Dot Product, Inverse)",
+            "completed": false
+          },
+          {
+            "id": "st-2-2",
+            "title": "Calculus for ML (Derivatives, Gradients, Chain Rule - conceptual)",
+            "completed": false
+          },
+          {
+            "id": "st-2-3",
+            "title": "Probability & Statistics (Distributions, Hypothesis Testing, Correlation)",
+            "completed": false
+          },
+          {
+            "id": "st-2-4",
+            "title": "NumPy: Arrays, array operations, broadcasting",
+            "completed": false
+          },
+          {
+            "id": "st-2-5",
+            "title": "Pandas: DataFrames, Series, indexing, selection",
+            "completed": false
+          },
+          {
+            "id": "st-2-6",
+            "title": "Pandas: Data Cleaning, handling missing values, duplicates",
+            "completed": false
+          },
+          {
+            "id": "st-2-7",
+            "title": "Pandas: Grouping, merging, reshaping data",
+            "completed": false
+          },
+          {
+            "id": "st-2-8",
+            "title": "Git Branching: branch, checkout, merge (basic workflow)",
+            "completed": false
+          },
+          {
+            "id": "st-2-9",
+            "title": "Git Conflict Resolution (manual merge)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r2-1",
+            "title": "Khan Academy: Linear Algebra",
+            "type": "Video",
+            "url": "https://www.khanacademy.org/math/linear-algebra",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r2-2",
+            "title": "StatQuest with Josh Starmer (Statistics/Probability videos)",
+            "type": "Video",
+            "url": "https://www.youtube.com/user/joshstarmer",
+            "durationOrSize": "Various"
+          },
+          {
+            "id": "r2-3",
+            "title": "Python Data Science Handbook (NumPy & Pandas chapters)",
+            "type": "Book",
+            "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r2-4",
+            "title": "Learn Pandas Tutorials",
+            "type": "Docs",
+            "url": "https://pandas.pydata.org/pandas-docs/stable/getting_started/tutorials.html",
+            "durationOrSize": "15 hours"
+          },
+          {
+            "id": "r2-5",
+            "title": "Real Python: Git Branching Tutorial",
+            "type": "Docs",
+            "url": "https://realpython.com/force-git-pull/",
+            "durationOrSize": "2 hours"
+          }
+        ],
+        "project": {
+          "title": "Exploratory Data Analysis (EDA) & Data Cleaning",
+          "difficulty": "Intermediate",
+          "estimatedHours": "18 Hours",
+          "skills": [
+            "NumPy",
+            "Pandas",
+            "Data Cleaning",
+            "Statistics",
+            "Git Branching"
+          ],
+          "deliverables": [
+            "Jupyter Notebook showcasing data loading, cleaning, and transformation.",
+            "Statistical summaries and visualizations (e.g., histograms, scatter plots).",
+            "Clear documentation of data issues and resolution steps.",
+            "Utilize Git branching for different phases of analysis (e.g., 'data-cleaning' branch, 'eda' branch)."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "Which Pandas function is primarily used to combine two DataFrames based on a common column?",
+            "options": [
+              "concat()",
+              "join()",
+              "merge()",
+              "append()"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-3",
+        "stageNumber": 3,
+        "title": "Machine Learning Core Concepts & Scikit-learn",
+        "status": "Upcoming",
+        "description": "This stage introduces the fundamental concepts of supervised and unsupervised machine learning, common algorithms, and practical implementation using the Scikit-learn library.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "108 Hours",
+        "skillsGained": [
+          "Supervised Learning",
+          "Unsupervised Learning",
+          "Regression",
+          "Classification",
+          "Clustering",
+          "Feature Engineering",
+          "Model Evaluation",
+          "Scikit-learn",
+          "Data Preprocessing",
+          "Advanced Git Merge"
+        ],
+        "prerequisites": "Strong Python, NumPy, Pandas, and foundational mathematical understanding.",
+        "industryRelevance": "Scikit-learn is the industry standard for traditional ML models. Mastering these concepts is fundamental for building predictive systems across various domains.",
+        "whyItMatters": "This stage is where you start building actual ML models, understanding their strengths, weaknesses, and how to select and evaluate them effectively, a core skill for any ML engineer.",
+        "subtopics": [
+          {
+            "id": "st-3-1",
+            "title": "Introduction to Machine Learning: Types, Workflow",
+            "completed": false
+          },
+          {
+            "id": "st-3-2",
+            "title": "Data Preprocessing: Scaling, Encoding, Feature Selection",
+            "completed": false
+          },
+          {
+            "id": "st-3-3",
+            "title": "Supervised Learning: Linear Regression, Logistic Regression",
+            "completed": false
+          },
+          {
+            "id": "st-3-4",
+            "title": "Supervised Learning: Decision Trees, Random Forests, SVMs",
+            "completed": false
+          },
+          {
+            "id": "st-3-5",
+            "title": "Unsupervised Learning: K-Means Clustering, PCA",
+            "completed": false
+          },
+          {
+            "id": "st-3-6",
+            "title": "Model Evaluation: Metrics (Accuracy, Precision, Recall, F1, MSE, R2), Cross-validation",
+            "completed": false
+          },
+          {
+            "id": "st-3-7",
+            "title": "Hyperparameter Tuning: Grid Search, Random Search",
+            "completed": false
+          },
+          {
+            "id": "st-3-8",
+            "title": "Scikit-learn API: Estimators, Transformers, Pipelines",
+            "completed": false
+          },
+          {
+            "id": "st-3-9",
+            "title": "Advanced Git Merging Strategies",
+            "completed": false
+          },
+          {
+            "id": "st-3-10",
+            "title": "Git Rebase (interactive rebase for simple commits)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r3-1",
+            "title": "Machine Learning Course by Andrew Ng (Coursera - lectures 1-5)",
+            "type": "Video",
+            "url": "https://www.coursera.org/learn/machine-learning",
+            "durationOrSize": "40 hours"
+          },
+          {
+            "id": "r3-2",
+            "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (Chapter 1-7)",
+            "type": "Book",
+            "url": "https://www.amazon.com/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1492032646",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r3-3",
+            "title": "Scikit-learn User Guide",
+            "type": "Docs",
+            "url": "https://scikit-learn.org/stable/user_guide.html",
+            "durationOrSize": "Reference"
+          },
+          {
+            "id": "r3-4",
+            "title": "Kaggle Micro-Courses: Intro to Machine Learning, Intermediate Machine Learning",
+            "type": "Practice",
+            "url": "https://www.kaggle.com/learn/overview",
+            "durationOrSize": "10 hours"
+          }
+        ],
+        "project": {
+          "title": "Predictive Model for a Real-World Dataset",
+          "difficulty": "Intermediate",
+          "estimatedHours": "24 Hours",
+          "skills": [
+            "Scikit-learn",
+            "Pandas",
+            "Feature Engineering",
+            "Model Evaluation",
+            "Git"
+          ],
+          "deliverables": [
+            "Select a dataset from Kaggle or UCI repository.",
+            "Perform full EDA, preprocessing, and feature engineering.",
+            "Train and evaluate at least two different ML models (e.g., Logistic Regression, Random Forest).",
+            "Compare model performance using appropriate metrics.",
+            "Document workflow in a Jupyter Notebook with clear explanations and Git commit history reflecting iterative model improvements."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "Which evaluation metric is most appropriate for a classification problem with imbalanced classes?",
+            "options": [
+              "Accuracy",
+              "Precision",
+              "F1-Score",
+              "Recall"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-4",
+        "stageNumber": 4,
+        "title": "Deep Learning Foundations & TensorFlow/Keras",
+        "status": "Upcoming",
+        "description": "This stage introduces the exciting world of deep learning, covering neural network architectures, common deep learning models, and practical implementation using TensorFlow/Keras.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "108 Hours",
+        "skillsGained": [
+          "Neural Networks",
+          "Deep Learning",
+          "TensorFlow",
+          "Keras",
+          "Convolutional Neural Networks (CNNs)",
+          "Recurrent Neural Networks (RNNs)",
+          "Activation Functions",
+          "Optimization Algorithms",
+          "Advanced Git"
+        ],
+        "prerequisites": "Solid understanding of ML fundamentals, Python, NumPy, and basic calculus concepts.",
+        "industryRelevance": "Deep learning is at the forefront of AI, driving innovations in computer vision, natural language processing, and more. TensorFlow/Keras are leading frameworks.",
+        "whyItMatters": "Mastering deep learning allows you to tackle more complex, unstructured data problems (images, text) and opens doors to advanced AI research and applications.",
+        "subtopics": [
+          {
+            "id": "st-4-1",
+            "title": "Introduction to Neural Networks: Perceptrons, Activation Functions",
+            "completed": false
+          },
+          {
+            "id": "st-4-2",
+            "title": "Forward and Backward Propagation (conceptual)",
+            "completed": false
+          },
+          {
+            "id": "st-4-3",
+            "title": "Loss Functions and Optimizers (SGD, Adam)",
+            "completed": false
+          },
+          {
+            "id": "st-4-4",
+            "title": "Introduction to TensorFlow/Keras: Tensors, Layers, Models",
+            "completed": false
+          },
+          {
+            "id": "st-4-5",
+            "title": "Building and Training Feedforward Neural Networks (Dense Layers)",
+            "completed": false
+          },
+          {
+            "id": "st-4-6",
+            "title": "Convolutional Neural Networks (CNNs) for Image Classification",
+            "completed": false
+          },
+          {
+            "id": "st-4-7",
+            "title": "Recurrent Neural Networks (RNNs) basics for Sequence Data",
+            "completed": false
+          },
+          {
+            "id": "st-4-8",
+            "title": "Regularization Techniques: Dropout, L1/L2",
+            "completed": false
+          },
+          {
+            "id": "st-4-9",
+            "title": "Advanced Git: rebase -i (squash, fixup), reflog",
+            "completed": false
+          },
+          {
+            "id": "st-4-10",
+            "title": "Git Bisect (conceptual), Cherry-pick (conceptual)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r4-1",
+            "title": "Deep Learning Specialization by Andrew Ng (Coursera - Course 1 & 2)",
+            "type": "Video",
+            "url": "https://www.coursera.org/specializations/deep-learning",
+            "durationOrSize": "60 hours"
+          },
+          {
+            "id": "r4-2",
+            "title": "TensorFlow Tutorials (Official Docs)",
+            "type": "Docs",
+            "url": "https://www.tensorflow.org/tutorials",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r4-3",
+            "title": "Keras Documentation",
+            "type": "Docs",
+            "url": "https://keras.io/",
+            "durationOrSize": "Reference"
+          },
+          {
+            "id": "r4-4",
+            "title": "Deep Learning with Python by François Chollet",
+            "type": "Book",
+            "url": "https://www.manning.com/books/deep-learning-with-python-second-edition",
+            "durationOrSize": "Self-paced"
+          }
+        ],
+        "project": {
+          "title": "Image Classifier with CNNs (TensorFlow/Keras)",
+          "difficulty": "Intermediate",
+          "estimatedHours": "24 Hours",
+          "skills": [
+            "TensorFlow",
+            "Keras",
+            "CNNs",
+            "Data Augmentation",
+            "Git Advanced"
+          ],
+          "deliverables": [
+            "Build a CNN model to classify images from a public dataset (e.g., CIFAR-10, Fashion MNIST).",
+            "Implement data augmentation techniques to improve model performance.",
+            "Visualize training progress (loss, accuracy curves).",
+            "Perform hyperparameter tuning.",
+            "Utilize `git rebase -i` to clean up commit history before merging to main branch."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary purpose of an activation function in a neural network?",
+            "options": [
+              "To prevent overfitting",
+              "To introduce non-linearity to the model",
+              "To normalize input data",
+              "To speed up gradient descent"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "stage-5",
+        "stageNumber": 5,
+        "title": "MLOps Basics, Model Deployment & CI/CD",
+        "status": "Upcoming",
+        "description": "This stage focuses on taking ML models from development to production, covering model deployment strategies, containerization with Docker, and automated CI/CD pipelines with GitHub Actions.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "126 Hours",
+        "skillsGained": [
+          "MLOps Concepts",
+          "Model Deployment",
+          "REST APIs",
+          "Flask",
+          "FastAPI",
+          "Docker",
+          "Containerization",
+          "GitHub Actions",
+          "CI/CD",
+          "Testing"
+        ],
+        "prerequisites": "Proficiency in Python, ML algorithms, Deep Learning fundamentals, and solid Git knowledge.",
+        "industryRelevance": "MLOps bridges the gap between ML development and operations, ensuring models are deployed, monitored, and maintained effectively in real-world scenarios. CI/CD is crucial for rapid and reliable releases.",
+        "whyItMatters": "Knowing how to deploy and manage ML models in production environments is a highly sought-after skill, transforming theoretical models into tangible, impactful applications.",
+        "subtopics": [
+          {
+            "id": "st-5-1",
+            "title": "Introduction to MLOps: Lifecycle, Challenges",
+            "completed": false
+          },
+          {
+            "id": "st-5-2",
+            "title": "Model Serialization: Pickle, Joblib, HDF5 (for Keras)",
+            "completed": false
+          },
+          {
+            "id": "st-5-3",
+            "title": "Building REST APIs for ML Models with Flask/FastAPI",
+            "completed": false
+          },
+          {
+            "id": "st-5-4",
+            "title": "Introduction to Docker: Dockerfiles, Images, Containers",
+            "completed": false
+          },
+          {
+            "id": "st-5-5",
+            "title": "Containerizing ML Applications with Docker",
+            "completed": false
+          },
+          {
+            "id": "st-5-6",
+            "title": "Introduction to GitHub Actions: Workflows, Triggers, Jobs",
+            "completed": false
+          },
+          {
+            "id": "st-5-7",
+            "title": "Implementing CI/CD for ML Project (Testing, Linting, Building Docker Image)",
+            "completed": false
+          },
+          {
+            "id": "st-5-8",
+            "title": "Basic Model Monitoring Concepts (drift, performance)",
+            "completed": false
+          },
+          {
+            "id": "st-5-9",
+            "title": "Unit Testing for ML Code (e.g., pytest)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r5-1",
+            "title": "MLOps Community Website",
+            "type": "Docs",
+            "url": "https://mlops.community/",
+            "durationOrSize": "Reference"
+          },
+          {
+            "id": "r5-2",
+            "title": "Flask by Example (Part 1-3)",
+            "type": "Docs",
+            "url": "https://realpython.com/flask-by-example-part-1-project-setup/",
+            "durationOrSize": "6 hours"
+          },
+          {
+            "id": "r5-3",
+            "title": "FastAPI Tutorial - User Guide",
+            "type": "Docs",
+            "url": "https://fastapi.tiangolo.com/tutorial/",
+            "durationOrSize": "8 hours"
+          },
+          {
+            "id": "r5-4",
+            "title": "Docker Crash Course for Absolute Beginners",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=fqMOX6JJkkg",
+            "durationOrSize": "3 hours"
+          },
+          {
+            "id": "r5-5",
+            "title": "GitHub Actions Documentation",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/actions",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r5-6",
+            "title": "Test-Driven Development with Python by Harry Percival",
+            "type": "Book",
+            "url": "http://www.obeythetestinggoat.com/pages/book.html",
+            "durationOrSize": "Self-paced"
+          }
+        ],
+        "project": {
+          "title": "Deploying an ML Model as a REST API with Docker and CI/CD",
+          "difficulty": "Intermediate",
+          "estimatedHours": "36 Hours",
+          "skills": [
+            "Flask/FastAPI",
+            "Docker",
+            "MLOps",
+            "GitHub Actions",
+            "Model Deployment",
+            "Testing"
+          ],
+          "deliverables": [
+            "Train a simple ML (or DL) model (e.g., a simple sentiment classifier or image predictor).",
+            "Create a Flask or FastAPI application to expose the model via a REST API.",
+            "Develop a Dockerfile to containerize the application and the model.",
+            "Set up a GitHub Actions workflow to automatically build the Docker image and run tests on push.",
+            "Deploy the containerized application (e.g., to a free cloud service or local Docker).",
+            "Includes unit tests for the API endpoints and model loading."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary benefit of using Docker for deploying machine learning models?",
+            "options": [
+              "It guarantees faster model training times.",
+              "It ensures environment consistency and portability.",
+              "It automatically optimizes model performance.",
+              "It provides built-in data versioning."
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-10-03T05:06:13.365Z"
+  },
+  "c": {
+    "title": "AI Adaptive Placement Roadmap — C",
+    "targetRole": "C",
+    "skillLevel": "Intermediate",
+    "weeklyStudyHours": 18,
+    "stages": [
+      {
+        "id": "stage-1",
+        "stageNumber": 1,
+        "title": "Modern Front-End Development with React",
+        "status": "Current",
+        "description": "This stage builds on your existing HTML, CSS, and JavaScript skills by diving deep into modern JavaScript (ES6+) and introducing React.js, a leading front-end library. You'll learn to build dynamic, component-based user interfaces.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "63 Hours",
+        "skillsGained": [
+          "Modern JavaScript (ES6+)",
+          "React.js Fundamentals",
+          "Component-Based Architecture",
+          "State Management (React Hooks)",
+          "React Router",
+          "Webpack/Vite Basics"
+        ],
+        "prerequisites": "Solid understanding of HTML, CSS, and vanilla JavaScript (DOM manipulation, functions, arrays, objects).",
+        "industryRelevance": "React.js is widely adopted by top companies for its efficiency, reusability, and strong community support. Mastery of React opens doors to numerous front-end and full-stack positions.",
+        "whyItMatters": "By mastering React, you'll be able to build complex, scalable, and maintainable user interfaces, making your front-end development more efficient and your applications more user-friendly. This is a critical step for any modern web developer.",
+        "subtopics": [
+          {
+            "id": "st-1-1",
+            "title": "Advanced JavaScript (ES6+ Features)",
+            "completed": false
+          },
+          {
+            "id": "st-1-2",
+            "title": "Introduction to React.js & JSX",
+            "completed": false
+          },
+          {
+            "id": "st-1-3",
+            "title": "React Components, Props & State",
+            "completed": false
+          },
+          {
+            "id": "st-1-4",
+            "title": "React Hooks (useState, useEffect, useContext)",
+            "completed": false
+          },
+          {
+            "id": "st-1-5",
+            "title": "Conditional Rendering & List Rendering",
+            "completed": false
+          },
+          {
+            "id": "st-1-6",
+            "title": "Handling Events & Forms in React",
+            "completed": false
+          },
+          {
+            "id": "st-1-7",
+            "title": "React Router for Navigation",
+            "completed": false
+          },
+          {
+            "id": "st-1-8",
+            "title": "Fetching Data (API Calls) in React",
+            "completed": false
+          },
+          {
+            "id": "st-1-9",
+            "title": "Basic Build Tools (Vite/Create React App)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1-1",
+            "title": "MDN Web Docs: JavaScript Guide (ES6+)",
+            "type": "Docs",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r1-2",
+            "title": "React Official Documentation (Learn React section)",
+            "type": "Docs",
+            "url": "https://react.dev/learn",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r1-3",
+            "title": "Net Ninja React Tutorial Series (YouTube)",
+            "type": "Video",
+            "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9gbbh8VEyRhKJFKxFDDG5Qi",
+            "durationOrSize": "10 hours"
+          },
+          {
+            "id": "r1-4",
+            "title": "Codecademy: Learn React.js (Interactive Course)",
+            "type": "Practice",
+            "url": "https://www.codecademy.com/learn/learn-react-js",
+            "durationOrSize": "20 hours"
+          }
+        ],
+        "project": {
+          "title": "Interactive Recipe Finder Application",
+          "difficulty": "Intermediate",
+          "estimatedHours": "18 Hours",
+          "skills": [
+            "React.js",
+            "API Integration",
+            "State Management",
+            "Routing"
+          ],
+          "deliverables": [
+            "React application allowing users to search for recipes from an external API (e.g., Spoonacular, TheMealDB).",
+            "Display a list of recipes with brief details.",
+            "Clicking on a recipe navigates to a detailed view with ingredients and instructions.",
+            "Implement basic filtering/sorting (e.g., by cuisine type).",
+            "Responsive design using CSS."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the purpose of the useEffect hook in React?",
+            "options": [
+              "To manage component state directly.",
+              "To handle side effects like data fetching or DOM manipulation.",
+              "To optimize component rendering performance.",
+              "To create context for global state."
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "stage-2",
+        "stageNumber": 2,
+        "title": "Back-End Development with Node.js & Express",
+        "status": "Upcoming",
+        "description": "Transition from front-end to back-end development by learning Node.js and Express.js. You'll build your first RESTful APIs, handle requests, manage routes, and connect your server to a SQL database, leveraging your existing SQL knowledge.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "63 Hours",
+        "skillsGained": [
+          "Node.js Runtime",
+          "npm Package Manager",
+          "Express.js",
+          "RESTful API Design",
+          "Middleware",
+          "Database Integration (SQL)",
+          "Environment Variables"
+        ],
+        "prerequisites": "Strong understanding of JavaScript (ES6+), basic SQL queries.",
+        "industryRelevance": "Node.js and Express form a powerful stack for building scalable back-end services. Many modern applications use Node.js for its non-blocking I/O and JavaScript's full-stack capabilities, making it highly valuable in the job market.",
+        "whyItMatters": "This stage empowers you to create the 'brain' of your applications, allowing your front-end to interact with data. You'll be able to build robust server-side logic, manage data, and provide essential services for your web applications.",
+        "subtopics": [
+          {
+            "id": "st-2-1",
+            "title": "Introduction to Node.js & npm",
+            "completed": false
+          },
+          {
+            "id": "st-2-2",
+            "title": "Node.js Modules & Asynchronous JavaScript",
+            "completed": false
+          },
+          {
+            "id": "st-2-3",
+            "title": "Introduction to Express.js Framework",
+            "completed": false
+          },
+          {
+            "id": "st-2-4",
+            "title": "Building RESTful APIs (GET, POST, PUT, DELETE)",
+            "completed": false
+          },
+          {
+            "id": "st-2-5",
+            "title": "Express Middleware & Routing",
+            "completed": false
+          },
+          {
+            "id": "st-2-6",
+            "title": "Connecting Express to a SQL Database (e.g., PostgreSQL/MySQL)",
+            "completed": false
+          },
+          {
+            "id": "st-2-7",
+            "title": "Handling Request Bodies & Parameters",
+            "completed": false
+          },
+          {
+            "id": "st-2-8",
+            "title": "Error Handling in Express",
+            "completed": false
+          },
+          {
+            "id": "st-2-9",
+            "title": "Securing API Keys with Environment Variables",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r2-1",
+            "title": "Node.js Official Documentation",
+            "type": "Docs",
+            "url": "https://nodejs.org/en/docs",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r2-2",
+            "title": "Express.js Official Documentation",
+            "type": "Docs",
+            "url": "https://expressjs.com/en/starter/installing.html",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r2-3",
+            "title": "FreeCodeCamp: Node.js and Express.js Course",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=Oe421EPjePM",
+            "durationOrSize": "12 hours"
+          },
+          {
+            "id": "r2-4",
+            "title": "The Odin Project: Node.js Course",
+            "type": "Practice",
+            "url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs",
+            "durationOrSize": "40 hours"
+          }
+        ],
+        "project": {
+          "title": "Simple Blog API with Node.js & Express",
+          "difficulty": "Intermediate",
+          "estimatedHours": "18 Hours",
+          "skills": [
+            "Node.js",
+            "Express.js",
+            "RESTful API",
+            "SQL Database",
+            "CRUD Operations"
+          ],
+          "deliverables": [
+            "A RESTful API for managing blog posts (create, read all, read by ID, update, delete).",
+            "Connect to a SQL database (e.g., using 'pg' for PostgreSQL or 'mysql2' for MySQL) to store post data.",
+            "Implement proper routing and middleware.",
+            "Handle basic error scenarios.",
+            "API documentation (e.g., using Postman collections or a simple README)."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "Which HTTP method is typically used to update an existing resource in a RESTful API?",
+            "options": [
+              "GET",
+              "POST",
+              "PUT",
+              "DELETE"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-3",
+        "stageNumber": 3,
+        "title": "Advanced Database Management & ORMs",
+        "status": "Upcoming",
+        "description": "Deepen your database knowledge beyond basic SQL. This stage focuses on advanced SQL concepts, introduces Object-Relational Mappers (ORMs) for seamless database interaction, and explores NoSQL databases like MongoDB to understand different data storage paradigms.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "63 Hours",
+        "skillsGained": [
+          "Advanced SQL",
+          "Database Design",
+          "SQL Joins",
+          "ORM (e.g., Sequelize/Prisma)",
+          "NoSQL Fundamentals (MongoDB)",
+          "Mongoose (for MongoDB)",
+          "Data Modeling"
+        ],
+        "prerequisites": "Solid grasp of SQL basics, Node.js and Express.js experience.",
+        "industryRelevance": "Database expertise is fundamental for any developer. Knowledge of both SQL and NoSQL, along with ORMs, makes you versatile and capable of choosing the right tools for diverse data management challenges in real-world applications.",
+        "whyItMatters": "Mastering databases means you can efficiently store, retrieve, and manage application data, which is the backbone of almost all software. ORMs simplify data interaction, and understanding NoSQL broadens your architectural options.",
+        "subtopics": [
+          {
+            "id": "st-3-1",
+            "title": "Advanced SQL Queries (JOINs, Subqueries, Aggregations)",
+            "completed": false
+          },
+          {
+            "id": "st-3-2",
+            "title": "Database Normalization & Indexing",
+            "completed": false
+          },
+          {
+            "id": "st-3-3",
+            "title": "Introduction to Object-Relational Mappers (ORMs)",
+            "completed": false
+          },
+          {
+            "id": "st-3-4",
+            "title": "Using Sequelize/Prisma with Node.js & Express",
+            "completed": false
+          },
+          {
+            "id": "st-3-5",
+            "title": "Schema Definition & Migrations with ORMs",
+            "completed": false
+          },
+          {
+            "id": "st-3-6",
+            "title": "Introduction to NoSQL Databases (Document vs. Relational)",
+            "completed": false
+          },
+          {
+            "id": "st-3-7",
+            "title": "MongoDB Fundamentals & Compass",
+            "completed": false
+          },
+          {
+            "id": "st-3-8",
+            "title": "Using Mongoose ODM with Node.js & Express",
+            "completed": false
+          },
+          {
+            "id": "st-3-9",
+            "title": "Choosing Between SQL and NoSQL",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r3-1",
+            "title": "SQLZoo (Interactive SQL Tutorial)",
+            "type": "Practice",
+            "url": "https://sqlzoo.net/",
+            "durationOrSize": "10 hours"
+          },
+          {
+            "id": "r3-2",
+            "title": "Sequelize Documentation",
+            "type": "Docs",
+            "url": "https://sequelize.org/docs/v6/getting-started/",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r3-3",
+            "title": "MongoDB University (M001: MongoDB Basics)",
+            "type": "Video",
+            "url": "https://university.mongodb.com/courses/M001/about",
+            "durationOrSize": "10 hours"
+          },
+          {
+            "id": "r3-4",
+            "title": "Mongoose Official Documentation",
+            "type": "Docs",
+            "url": "https://mongoosejs.com/docs/guide.html",
+            "durationOrSize": "Self-paced"
+          }
+        ],
+        "project": {
+          "title": "E-commerce Product Catalog API (Dual DB)",
+          "difficulty": "Intermediate",
+          "estimatedHours": "18 Hours",
+          "skills": [
+            "SQL (ORM)",
+            "NoSQL (MongoDB)",
+            "Node.js",
+            "Express.js",
+            "API Design"
+          ],
+          "deliverables": [
+            "Extend the previous API or create a new one for an e-commerce product catalog.",
+            "Store product details (name, description, price, stock) in a SQL database using an ORM (e.g., Sequelize).",
+            "Store product reviews or comments in a MongoDB database, linked to the SQL products.",
+            "Implement API endpoints to manage both products and reviews (CRUD operations).",
+            "Demonstrate how to query and join data from both databases in your API responses."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary benefit of using an ORM like Sequelize?",
+            "options": [
+              "It eliminates the need for any database.",
+              "It allows you to write database queries using object-oriented code instead of raw SQL.",
+              "It makes your database faster.",
+              "It provides a visual interface for database management."
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "stage-4",
+        "stageNumber": 4,
+        "title": "Version Control (Git), Deployment & CI/CD",
+        "status": "Upcoming",
+        "description": "Master professional development workflows. This stage covers Git from basics to advanced techniques, GitHub for collaboration, and introduces deployment strategies with cloud platforms, including setting up Continuous Integration/Continuous Deployment (CI/CD) pipelines with GitHub Actions.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "72 Hours",
+        "skillsGained": [
+          "Git Fundamentals",
+          "GitHub Collaboration",
+          "Branching & Merging Strategies",
+          "Git Conflict Resolution",
+          "Advanced Git Commands",
+          "GitHub Actions (CI/CD)",
+          "Cloud Deployment Basics (Heroku/Vercel/Netlify)",
+          "Environment Setup"
+        ],
+        "prerequisites": "Working knowledge of front-end and back-end development. Basic understanding of command line.",
+        "industryRelevance": "Git is the universal standard for version control. Proficiency in Git, GitHub, and CI/CD pipelines is non-negotiable for modern software development, enabling collaboration, automated testing, and efficient deployment, highly valued by all tech companies.",
+        "whyItMatters": "These skills ensure your code is managed effectively, allows you to collaborate seamlessly with teams, and automates the process of testing and deploying your applications, making you a productive and essential team member.",
+        "subtopics": [
+          {
+            "id": "st-4-1",
+            "title": "Git Basics: Init, Clone, Status, Add, Commit",
+            "completed": false
+          },
+          {
+            "id": "st-4-2",
+            "title": "Commit Hygiene: Diff, Log, Amend, Revert",
+            "completed": false
+          },
+          {
+            "id": "st-4-3",
+            "title": "Branching & Merging: Branch, Checkout, Merge",
+            "completed": false
+          },
+          {
+            "id": "st-4-4",
+            "title": "Conflict Resolution Strategies",
+            "completed": false
+          },
+          {
+            "id": "st-4-5",
+            "title": "Working with Remotes: Push, Pull, Fetch",
+            "completed": false
+          },
+          {
+            "id": "st-4-6",
+            "title": "Advanced Git: Rebase -i (Interactive Rebase)",
+            "completed": false
+          },
+          {
+            "id": "st-4-7",
+            "title": "Advanced Git: Squash Commits",
+            "completed": false
+          },
+          {
+            "id": "st-4-8",
+            "title": "Advanced Git: Reflog, Bisect, Cherry-Pick",
+            "completed": false
+          },
+          {
+            "id": "st-4-9",
+            "title": "GitHub Collaboration: Pull Requests, Code Reviews",
+            "completed": false
+          },
+          {
+            "id": "st-4-10",
+            "title": "Introduction to Cloud Deployment (Heroku, Vercel/Netlify)",
+            "completed": false
+          },
+          {
+            "id": "st-4-11",
+            "title": "Setting up Environment Variables for Deployment",
+            "completed": false
+          },
+          {
+            "id": "st-4-12",
+            "title": "Introduction to CI/CD & GitHub Actions",
+            "completed": false
+          },
+          {
+            "id": "st-4-13",
+            "title": "Building a Basic CI/CD Workflow (Build, Test, Deploy)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r4-1",
+            "title": "Pro Git Book (Official Documentation)",
+            "type": "Docs",
+            "url": "https://git-scm.com/book/en/v2",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r4-2",
+            "title": "Oh My Git! (Interactive Game)",
+            "type": "Practice",
+            "url": "https://ohmygit.org/",
+            "durationOrSize": "4 hours"
+          },
+          {
+            "id": "r4-3",
+            "title": "GitHub Docs: Getting Started with GitHub Actions",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions",
+            "durationOrSize": "6 hours"
+          },
+          {
+            "id": "r4-4",
+            "title": "Deploying Node.js to Heroku (Guide)",
+            "type": "Docs",
+            "url": "https://devcenter.heroku.com/articles/deploying-nodejs",
+            "durationOrSize": "2 hours"
+          },
+          {
+            "id": "r4-5",
+            "title": "Vercel / Netlify Deployment Guides",
+            "type": "Docs",
+            "url": "https://vercel.com/docs/deployments/overview | https://docs.netlify.com/site-deploys/overview/",
+            "durationOrSize": "2 hours"
+          }
+        ],
+        "project": {
+          "title": "Automated Full-Stack Deployment Pipeline",
+          "difficulty": "Intermediate",
+          "estimatedHours": "18 Hours",
+          "skills": [
+            "Git",
+            "GitHub",
+            "CI/CD",
+            "Deployment",
+            "Node.js",
+            "React.js"
+          ],
+          "deliverables": [
+            "Take your Recipe Finder (React) and Blog API (Node.js/Express) projects.",
+            "Ensure both projects are in separate GitHub repositories with clear commit history using proper hygiene (e.g., squashing related commits).",
+            "Set up a GitHub Actions workflow for the front-end to automatically build and deploy to Vercel/Netlify on push to main.",
+            "Set up a GitHub Actions workflow for the back-end to automatically run tests and deploy to Heroku/Render on push to main.",
+            "Demonstrate the use of `git rebase -i` to clean up commit history before merging features."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "You have made several small commits for a single feature and want to combine them into one clean commit before merging. Which Git command would you use?",
+            "options": [
+              "git merge --squash",
+              "git rebase -i",
+              "git commit --amend",
+              "git cherry-pick"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "stage-5",
+        "stageNumber": 5,
+        "title": "Full Stack Application Development & Testing",
+        "status": "Upcoming",
+        "description": "Synthesize your front-end and back-end knowledge to build a complete, production-ready full-stack application. Focus on integrating both parts, implementing robust authentication, advanced state management, and ensuring code quality through testing.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "72 Hours",
+        "skillsGained": [
+          "Full Stack Integration",
+          "Authentication (JWT/OAuth)",
+          "State Management (Redux/Context API)",
+          "Unit Testing (Jest)",
+          "Integration Testing",
+          "Security Best Practices",
+          "Scalable Architecture Basics"
+        ],
+        "prerequisites": "Completion of all previous stages (React, Node.js/Express, Databases, Git/Deployment).",
+        "industryRelevance": "Building complete full-stack applications is the ultimate goal for C. This stage hones your ability to architect, develop, and test complex systems, which is highly sought after for mid-level and senior developer roles.",
+        "whyItMatters": "This stage transforms you into a truly 'full-stack' developer, capable of delivering end-to-end solutions. You'll understand how all pieces fit together, from UI to database, and learn to build secure, reliable, and testable applications.",
+        "subtopics": [
+          {
+            "id": "st-5-1",
+            "title": "Architecting Full Stack Applications (Monolith vs. Microservices overview)",
+            "completed": false
+          },
+          {
+            "id": "st-5-2",
+            "title": "Connecting React Front-end to Node.js Back-end",
+            "completed": false
+          },
+          {
+            "id": "st-5-3",
+            "title": "User Authentication & Authorization (JWT)",
+            "completed": false
+          },
+          {
+            "id": "st-5-4",
+            "title": "Advanced State Management in React (Redux Toolkit / Context API)",
+            "completed": false
+          },
+          {
+            "id": "st-5-5",
+            "title": "Introduction to Unit Testing with Jest (Front-end & Back-end)",
+            "completed": false
+          },
+          {
+            "id": "st-5-6",
+            "title": "React Testing Library for UI Component Testing",
+            "completed": false
+          },
+          {
+            "id": "st-5-7",
+            "title": "Integration Testing for API Endpoints",
+            "completed": false
+          },
+          {
+            "id": "st-5-8",
+            "title": "Security Best Practices (CORS, XSS, CSRF, input validation)",
+            "completed": false
+          },
+          {
+            "id": "st-5-9",
+            "title": "WebSockets for Real-time Communication (Optional)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r5-1",
+            "title": "Full-Stack Web Development Course (Harvard CS50W)",
+            "type": "Video",
+            "url": "https://cs50.harvard.edu/web/2020/",
+            "durationOrSize": "12 weeks"
+          },
+          {
+            "id": "r5-2",
+            "title": "Official Redux Toolkit Documentation",
+            "type": "Docs",
+            "url": "https://redux-toolkit.js.org/",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r5-3",
+            "title": "Authentication with JWT (scotch.io)",
+            "type": "Docs",
+            "url": "https://www.digitalocean.com/community/tutorials/nodejs-jwt-authentication-tutorial",
+            "durationOrSize": "2 hours"
+          },
+          {
+            "id": "r5-4",
+            "title": "Jest & React Testing Library Documentation",
+            "type": "Docs",
+            "url": "https://jestjs.io/docs/en/getting-started | https://testing-library.com/docs/react-testing-library/intro/",
+            "durationOrSize": "Self-paced"
+          }
+        ],
+        "project": {
+          "title": "Real-time Chat Application (Full Stack)",
+          "difficulty": "Intermediate",
+          "estimatedHours": "24 Hours",
+          "skills": [
+            "Full Stack Development",
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "JWT Auth",
+            "WebSockets",
+            "Testing"
+          ],
+          "deliverables": [
+            "A full-stack chat application where users can register, log in, and participate in chat rooms.",
+            "User authentication using JWT tokens.",
+            "Real-time messaging functionality (e.g., using Socket.io).",
+            "Store user data and messages in a MongoDB database.",
+            "Implement front-end (React) and back-end (Node.js/Express) unit tests.",
+            "Deploy the entire application with CI/CD."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary benefit of using JWT (JSON Web Tokens) for authentication?",
+            "options": [
+              "It removes the need for a database.",
+              "It allows for stateless authentication, where the server doesn't need to store session data.",
+              "It encrypts all user data by default.",
+              "It is only compatible with React applications."
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "id": "stage-6",
+        "stageNumber": 6,
+        "title": "Interview Preparation & System Design Basics",
+        "status": "Upcoming",
+        "description": "Prepare for technical interviews by sharpening your problem-solving skills, understanding common data structures and algorithms, and gaining an introductory understanding of system design principles. Refine your portfolio and practice behavioral questions.",
+        "difficulty": "Intermediate to Advanced",
+        "estimatedHours": "54 Hours",
+        "skillsGained": [
+          "Data Structures",
+          "Algorithms (Sorting, Searching)",
+          "Time/Space Complexity",
+          "LeetCode Problem Solving",
+          "System Design Fundamentals",
+          "Mock Interviewing",
+          "Portfolio Presentation"
+        ],
+        "prerequisites": "All prior development stages completed. Basic understanding of core programming concepts.",
+        "industryRelevance": "Mastering algorithms and data structures is crucial for passing technical screens at almost all tech companies. System design skills are vital for mid-to-senior roles, demonstrating your ability to build robust, scalable solutions.",
+        "whyItMatters": "This stage bridges your practical development skills with the theoretical knowledge needed to excel in technical interviews. It's about demonstrating your problem-solving capabilities and architectural thinking to potential employers.",
+        "subtopics": [
+          {
+            "id": "st-6-1",
+            "title": "Big O Notation & Algorithmic Complexity",
+            "completed": false
+          },
+          {
+            "id": "st-6-2",
+            "title": "Common Data Structures (Arrays, Linked Lists, Stacks, Queues, Trees, Hash Maps)",
+            "completed": false
+          },
+          {
+            "id": "st-6-3",
+            "title": "Fundamental Algorithms (Sorting, Searching, Recursion)",
+            "completed": false
+          },
+          {
+            "id": "st-6-4",
+            "title": "LeetCode Practice (Easy & Medium problems related to JS)",
+            "completed": false
+          },
+          {
+            "id": "st-6-5",
+            "title": "Introduction to System Design (Scalability, Load Balancing, Caching)",
+            "completed": false
+          },
+          {
+            "id": "st-6-6",
+            "title": "Designing a Simple System (e.g., URL Shortener, Twitter Feed)",
+            "completed": false
+          },
+          {
+            "id": "st-6-7",
+            "title": "Behavioral Interview Questions & STAR Method",
+            "completed": false
+          },
+          {
+            "id": "st-6-8",
+            "title": "Resume & Portfolio Optimization",
+            "completed": false
+          },
+          {
+            "id": "st-6-9",
+            "title": "Mock Interviews & Feedback Sessions",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r6-1",
+            "title": "AlgoExpert / LeetCode (Practice Platform)",
+            "type": "Practice",
+            "url": "https://www.algoexpert.io/ | https://leetcode.com/",
+            "durationOrSize": "Self-paced (Ongoing)"
+          },
+          {
+            "id": "r6-2",
+            "title": "Grokking the System Design Interview (Educative.io)",
+            "type": "Docs",
+            "url": "https://www.educative.io/courses/grokking-the-system-design-interview",
+            "durationOrSize": "40 hours"
+          },
+          {
+            "id": "r6-3",
+            "title": "Cracking the Coding Interview (Book)",
+            "type": "Docs",
+            "url": "https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850",
+            "durationOrSize": "Self-paced"
+          },
+          {
+            "id": "r6-4",
+            "title": "Pramp (Free Mock Interview Platform)",
+            "type": "Practice",
+            "url": "https://www.pramp.com/#/",
+            "durationOrSize": "Ongoing"
+          }
+        ],
+        "project": {
+          "title": "Interview-Ready Portfolio & LeetCode Tracker",
+          "difficulty": "Intermediate",
+          "estimatedHours": "18 Hours",
+          "skills": [
+            "Problem Solving",
+            "Data Structures",
+            "Algorithms",
+            "Communication",
+            "Portfolio Building"
+          ],
+          "deliverables": [
+            "Select your top 3-4 projects, ensure they are well-documented with clear READMEs, live demos, and clean code.",
+            "Solve and thoroughly comment at least 20-30 LeetCode 'Easy' and 'Medium' problems in JavaScript, committed to a public GitHub repository.",
+            "Create a personal portfolio website or a well-structured GitHub profile showcasing your projects and LeetCode solutions.",
+            "Participate in at least 2-3 mock interviews, either with peers or on platforms like Pramp."
+          ],
+          "githubBadgeText": "Interview Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What does 'Big O Notation' primarily describe?",
+            "options": [
+              "The exact execution time of an algorithm.",
+              "The worst-case time or space complexity of an algorithm as the input size grows.",
+              "The average memory usage of a data structure.",
+              "The number of lines of code in a program."
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-10-03T05:10:15.664Z"
+  },
+  "backend development": {
+    "title": "AI Adaptive Placement Roadmap — Backend Development",
+    "targetRole": "Backend Development",
+    "skillLevel": "Intermediate",
+    "weeklyStudyHours": 18,
+    "stages": [
+      {
+        "id": "stage-1",
+        "stageNumber": 1,
+        "title": "Backend Foundation: Node.js & Express.js Core",
+        "status": "Completed",
+        "description": "This stage builds on your JavaScript knowledge to introduce core backend development using Node.js and the Express.js framework. You'll learn to set up servers, handle routes, and manage dependencies, alongside mastering essential Git version control practices.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "72 Hours",
+        "skillsGained": [
+          "Node.js",
+          "Express.js",
+          "RESTful API Concepts",
+          "NPM",
+          "Git Basics",
+          "HTTP Protocols"
+        ],
+        "prerequisites": "Solid understanding of JavaScript (ES6+), HTML, CSS, and basic SQL.",
+        "industryRelevance": "Node.js and Express are foundational for many modern web services due to their performance and JavaScript ecosystem compatibility, highly valued for full-stack and backend roles.",
+        "whyItMatters": "Mastering Node.js and Express is crucial for building scalable and efficient backend services. Strong Git skills ensure collaborative development and robust code management.",
+        "subtopics": [
+          {
+            "id": "st-1-1",
+            "title": "Node.js Runtime & NPM",
+            "completed": true
+          },
+          {
+            "id": "st-1-2",
+            "title": "HTTP Protocol & Request/Response Cycle",
+            "completed": true
+          },
+          {
+            "id": "st-1-3",
+            "title": "Express.js Fundamentals: Routing & Middleware",
+            "completed": true
+          },
+          {
+            "id": "st-1-4",
+            "title": "Setting up a RESTful API structure",
+            "completed": true
+          },
+          {
+            "id": "st-1-5",
+            "title": "Basic Git: init, clone, status, add, commit, diff, log",
+            "completed": true
+          },
+          {
+            "id": "st-1-6",
+            "title": "Error Handling & Debugging in Node.js",
+            "completed": true
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1",
+            "title": "Node.js Official Documentation",
+            "type": "Docs",
+            "url": "https://nodejs.org/docs/latest/",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r2",
+            "title": "Express.js Guide",
+            "type": "Docs",
+            "url": "https://expressjs.com/en/starter/installing.html",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r3",
+            "title": "The Net Ninja - Node.js Tutorial for Beginners",
+            "type": "Video",
+            "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcWxgrhEYBMJCPuL5yXfCcOgWS",
+            "durationOrSize": "8 hours"
+          },
+          {
+            "id": "r4",
+            "title": "Pro Git Book (Chapters 1-3)",
+            "type": "Docs",
+            "url": "https://git-scm.com/book/en/v2",
+            "durationOrSize": "3 hours reading"
+          },
+          {
+            "id": "r5",
+            "title": "Postman/Insomnia for API Testing",
+            "type": "Practice",
+            "url": "https://www.postman.com/downloads/",
+            "durationOrSize": "N/A"
+          }
+        ],
+        "project": {
+          "title": "Basic CRUD API for a Task Manager",
+          "difficulty": "Intermediate",
+          "estimatedHours": "15 Hours",
+          "skills": [
+            "Node.js",
+            "Express.js",
+            "RESTful API",
+            "Git"
+          ],
+          "deliverables": [
+            "A Node.js Express server with at least 4 routes (GET all, GET by ID, POST, PUT, DELETE) for tasks.",
+            "Data stored temporarily in memory (e.g., an array of objects).",
+            "Proper HTTP status codes for responses.",
+            "README.md with setup and usage instructions.",
+            "All code committed to a GitHub repository with clean commit messages."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary role of middleware in Express.js?",
+            "options": [
+              "To define routes for HTTP requests.",
+              "To handle requests and responses before they reach route handlers.",
+              "To serve static files to clients.",
+              "To manage database connections."
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "Which Git command is used to record changes to the repository?",
+            "options": [
+              "git status",
+              "git diff",
+              "git add",
+              "git commit"
+            ],
+            "answerIndex": 3
+          }
+        ]
+      },
+      {
+        "id": "stage-2",
+        "stageNumber": 2,
+        "title": "Data Persistence: SQL Databases & ORMs",
+        "status": "Completed",
+        "description": "This stage dives into integrating SQL databases with your Node.js applications. You'll learn to design schemas, manage data using PostgreSQL, and abstract database interactions with an Object-Relational Mapper (ORM) like Sequelize, alongside mastering Git branching strategies.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "90 Hours",
+        "skillsGained": [
+          "PostgreSQL",
+          "Database Schema Design",
+          "Sequelize ORM",
+          "SQL Advanced Queries",
+          "Database Migrations",
+          "Git Branching & Merging"
+        ],
+        "prerequisites": "Completed Stage 1: Backend Foundation with Node.js & Express.js, and solid SQL basics.",
+        "industryRelevance": "Database proficiency is non-negotiable for backend developers. ORMs like Sequelize are critical for efficient data management in Node.js applications, enhancing development speed and maintainability.",
+        "whyItMatters": "Understanding how to securely and efficiently interact with databases is fundamental for building dynamic applications. Effective Git branching is essential for team collaboration and managing multiple features simultaneously.",
+        "subtopics": [
+          {
+            "id": "st-2-1",
+            "title": "Relational Database Concepts & Schema Design",
+            "completed": true
+          },
+          {
+            "id": "st-2-2",
+            "title": "PostgreSQL Setup & Basic Operations",
+            "completed": true
+          },
+          {
+            "id": "st-2-3",
+            "title": "Advanced SQL: Joins, Subqueries, Aggregations",
+            "completed": true
+          },
+          {
+            "id": "st-2-4",
+            "title": "Introduction to ORMs (Sequelize): Models, Associations",
+            "completed": true
+          },
+          {
+            "id": "st-2-5",
+            "title": "Database Migrations & Seeding with Sequelize CLI",
+            "completed": true
+          },
+          {
+            "id": "st-2-6",
+            "title": "Git Branching: branch, checkout, merge",
+            "completed": true
+          },
+          {
+            "id": "st-2-7",
+            "title": "Resolving Merge Conflicts in Git",
+            "completed": true
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1",
+            "title": "PostgreSQL Tutorial",
+            "type": "Docs",
+            "url": "https://www.postgresqltutorial.com/",
+            "durationOrSize": "10 hours"
+          },
+          {
+            "id": "r2",
+            "title": "Sequelize Documentation",
+            "type": "Docs",
+            "url": "https://sequelize.org/master/manual/getting-started.html",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r3",
+            "title": "SQLZoo - Interactive SQL Tutorials",
+            "type": "Practice",
+            "url": "https://sqlzoo.net/",
+            "durationOrSize": "5 hours"
+          },
+          {
+            "id": "r4",
+            "title": "The Net Ninja - PostgreSQL Tutorial (Node/Express focus)",
+            "type": "Video",
+            "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcWxgrhEYBMJCPuL5yXfCcOgWS",
+            "durationOrSize": "5 hours"
+          },
+          {
+            "id": "r5",
+            "title": "Git Branching and Merging Explained",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=fyL-N9U8qG0",
+            "durationOrSize": "40 mins"
+          }
+        ],
+        "project": {
+          "title": "Persistence Layer for a Blogging Platform",
+          "difficulty": "Intermediate",
+          "estimatedHours": "20 Hours",
+          "skills": [
+            "Node.js",
+            "Express.js",
+            "PostgreSQL",
+            "Sequelize",
+            "Database Design",
+            "Git Branching"
+          ],
+          "deliverables": [
+            "Extend the Task Manager API (or create a new one for Blogs/Authors) to use PostgreSQL.",
+            "Define models for 'Post' and 'Author' with associations using Sequelize.",
+            "Implement CRUD operations for Posts and Authors, including relationships (e.g., an author has many posts).",
+            "Use database migrations to manage schema changes.",
+            "Demonstrate feature development using Git branching, merging feature branches into 'main'."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is an ORM (Object-Relational Mapper) and what problem does it solve?",
+            "options": [
+              "A tool for database administration and backup.",
+              "A framework that maps object-oriented concepts to relational database tables, simplifying database interaction.",
+              "A language for querying databases directly.",
+              "A method for improving database performance."
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "When developing a new feature, which Git command should you use to create a separate line of development?",
+            "options": [
+              "git commit",
+              "git merge",
+              "git branch",
+              "git push"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-3",
+        "stageNumber": 3,
+        "title": "API Security & Authentication",
+        "status": "Completed",
+        "description": "This stage focuses on making your APIs secure and robust. You'll implement user authentication and authorization mechanisms like JWT and understand best practices for protecting sensitive data, while solidifying advanced Git workflows for collaborative development.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "72 Hours",
+        "skillsGained": [
+          "JWT Authentication",
+          "Password Hashing (Bcrypt)",
+          "Authentication Strategies",
+          "Authorization (Role-Based Access Control)",
+          "API Security Best Practices",
+          "Advanced Git Workflows"
+        ],
+        "prerequisites": "Completed Stage 2: Data Persistence with SQL Databases & ORMs, and strong understanding of HTTP.",
+        "industryRelevance": "Security is paramount in backend development. Companies heavily rely on developers who can implement secure authentication and authorization systems to protect user data and application integrity.",
+        "whyItMatters": "Without robust security measures, any application is vulnerable. Mastering these topics ensures you can build trusted, secure services. Advanced Git workflows are key for efficient and error-free team development.",
+        "subtopics": [
+          {
+            "id": "st-3-1",
+            "title": "Hashing Passwords with Bcrypt",
+            "completed": true
+          },
+          {
+            "id": "st-3-2",
+            "title": "JWT (JSON Web Tokens) Implementation",
+            "completed": true
+          },
+          {
+            "id": "st-3-3",
+            "title": "User Registration & Login API",
+            "completed": true
+          },
+          {
+            "id": "st-3-4",
+            "title": "Protecting Routes with Middleware",
+            "completed": true
+          },
+          {
+            "id": "st-3-5",
+            "title": "Authorization: Role-Based Access Control (RBAC)",
+            "completed": true
+          },
+          {
+            "id": "st-3-6",
+            "title": "API Rate Limiting & Input Validation",
+            "completed": true
+          },
+          {
+            "id": "st-3-7",
+            "title": "Git: `rebase -i` for interactive rebase, `squash` commits",
+            "completed": true
+          },
+          {
+            "id": "st-3-8",
+            "title": "Git: `reflog` for recovering lost work",
+            "completed": true
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1",
+            "title": "JWT.io - Introduction to JWT",
+            "type": "Docs",
+            "url": "https://jwt.io/introduction",
+            "durationOrSize": "1 hour"
+          },
+          {
+            "id": "r2",
+            "title": "Passport.js Documentation (Node.js Auth)",
+            "type": "Docs",
+            "url": "http://www.passportjs.org/docs/",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r3",
+            "title": "OWASP API Security Top 10",
+            "type": "Docs",
+            "url": "https://owasp.org/www-project-api-security/",
+            "durationOrSize": "3 hours reading"
+          },
+          {
+            "id": "r4",
+            "title": "Net Ninja - JWT Auth Tutorial (Node.js)",
+            "type": "Video",
+            "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcWxgrhEYBMJCPuL5yXfCcOgWS",
+            "durationOrSize": "3 hours"
+          },
+          {
+            "id": "r5",
+            "title": "Advanced Git Features",
+            "type": "Docs",
+            "url": "https://www.atlassian.com/git/tutorials/rewriting-history",
+            "durationOrSize": "2 hours reading"
+          }
+        ],
+        "project": {
+          "title": "Secure API for User Management & Content Access",
+          "difficulty": "Intermediate",
+          "estimatedHours": "20 Hours",
+          "skills": [
+            "Node.js",
+            "Express.js",
+            "PostgreSQL",
+            "Sequelize",
+            "JWT",
+            "Bcrypt",
+            "API Security",
+            "Git Rebase/Squash"
+          ],
+          "deliverables": [
+            "Extend a previous project (e.g., Blog Platform) to include user registration and login.",
+            "Implement JWT-based authentication for protecting specific API routes.",
+            "Implement role-based authorization (e.g., 'admin' can delete posts, 'user' can only view/create).",
+            "Use Bcrypt for password hashing.",
+            "Ensure robust input validation and error handling.",
+            "Demonstrate use of `git rebase -i` to clean up commit history before merging."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "Why should you hash passwords instead of storing them in plain text?",
+            "options": [
+              "To save database space.",
+              "To make them easier to retrieve later.",
+              "To protect them from being directly readable even if the database is breached.",
+              "To speed up user login times."
+            ],
+            "answerIndex": 2
+          },
+          {
+            "question": "What is the primary use case for `git rebase -i`?",
+            "options": [
+              "To merge multiple branches together.",
+              "To create a new branch from an existing commit.",
+              "To interactively rewrite, squash, or reorder commits in your local history.",
+              "To discard all local changes and fetch from remote."
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-4",
+        "stageNumber": 4,
+        "title": "Testing, Deployment & DevOps Basics",
+        "status": "Completed",
+        "description": "This stage focuses on making your backend applications production-ready. You'll learn unit and integration testing, implement robust error handling, set up logging, and deploy your application to a cloud platform. This also includes deep diving into GitHub Actions for CI/CD.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "90 Hours",
+        "skillsGained": [
+          "Unit Testing (Jest)",
+          "Integration Testing (Supertest)",
+          "Error Handling Middleware",
+          "Logging (Winston)",
+          "Environment Variables",
+          "Cloud Deployment (Heroku/Render)",
+          "CI/CD (GitHub Actions)"
+        ],
+        "prerequisites": "Completed Stage 3: API Security & Authentication, and understanding of application architecture.",
+        "industryRelevance": "Quality assurance through testing and automated deployment (CI/CD) are critical for delivering reliable software quickly. DevOps skills are highly sought after in modern tech companies.",
+        "whyItMatters": "Writing tests ensures your code works as expected and prevents regressions. Automating deployments through CI/CD pipelines significantly speeds up development cycles and reduces manual errors, making you a more valuable asset to any team.",
+        "subtopics": [
+          {
+            "id": "st-4-1",
+            "title": "Introduction to Software Testing: Unit vs. Integration",
+            "completed": true
+          },
+          {
+            "id": "st-4-2",
+            "title": "Unit Testing with Jest: Setup, Assertions, Mocks",
+            "completed": true
+          },
+          {
+            "id": "st-4-3",
+            "title": "Integration Testing with Supertest for Express APIs",
+            "completed": true
+          },
+          {
+            "id": "st-4-4",
+            "title": "Centralized Error Handling & Logging (e.g., Winston)",
+            "completed": true
+          },
+          {
+            "id": "st-4-5",
+            "title": "Managing Environment Variables (.env)",
+            "completed": true
+          },
+          {
+            "id": "st-4-6",
+            "title": "Cloud Deployment Basics (e.g., Heroku, Render, Vercel for API)",
+            "completed": true
+          },
+          {
+            "id": "st-4-7",
+            "title": "Introduction to GitHub Actions: Workflows, Jobs, Steps",
+            "completed": true
+          },
+          {
+            "id": "st-4-8",
+            "title": "Building a Basic CI/CD Pipeline with GitHub Actions for Node.js",
+            "completed": true
+          },
+          {
+            "id": "st-4-9",
+            "title": "Git: `bisect` for debugging, `cherry-pick` for specific commits",
+            "completed": true
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1",
+            "title": "Jest Documentation",
+            "type": "Docs",
+            "url": "https://jestjs.io/docs/getting-started",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r2",
+            "title": "Supertest Documentation",
+            "type": "Docs",
+            "url": "https://github.com/visionmedia/supertest",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r3",
+            "title": "Winston Logger Documentation",
+            "type": "Docs",
+            "url": "https://www.npmjs.com/package/winston",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r4",
+            "title": "Heroku/Render Deployment Guides",
+            "type": "Docs",
+            "url": "https://devcenter.heroku.com/articles/deploying-nodejs",
+            "durationOrSize": "3 hours"
+          },
+          {
+            "id": "r5",
+            "title": "GitHub Actions Documentation",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/actions",
+            "durationOrSize": "5 hours"
+          },
+          {
+            "id": "r6",
+            "title": "Advanced Git: Bisect and Cherry-pick",
+            "type": "Docs",
+            "url": "https://www.atlassian.com/git/tutorials/advanced-overview",
+            "durationOrSize": "2 hours reading"
+          }
+        ],
+        "project": {
+          "title": "Production-Ready RESTful API with CI/CD",
+          "difficulty": "Intermediate",
+          "estimatedHours": "25 Hours",
+          "skills": [
+            "Node.js",
+            "Express.js",
+            "Jest",
+            "Supertest",
+            "CI/CD",
+            "GitHub Actions",
+            "Cloud Deployment"
+          ],
+          "deliverables": [
+            "Take a previous project (e.g., Secure Blog API) and implement comprehensive unit and integration tests.",
+            "Add robust error handling and logging using Winston.",
+            "Configure environment variables for sensitive data.",
+            "Deploy the API to a cloud platform (e.g., Heroku/Render).",
+            "Set up a GitHub Actions workflow to automatically run tests and deploy on pushes to the main branch.",
+            "Demonstrate `git bisect` for finding a bug's introduction point and `git cherry-pick` for specific fixes."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the main benefit of Continuous Integration (CI)?",
+            "options": [
+              "To allow developers to work in isolation.",
+              "To merge code changes frequently, detect integration issues early, and automate builds/tests.",
+              "To manually deploy code to production servers.",
+              "To document code for future reference."
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "Which Git command is useful for finding the specific commit that introduced a bug by performing a binary search?",
+            "options": [
+              "git revert",
+              "git reset",
+              "git bisect",
+              "git blame"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-5",
+        "stageNumber": 5,
+        "title": "Scalability, Performance & Advanced Backend Patterns",
+        "status": "Completed",
+        "description": "This final stage explores advanced backend concepts for building high-performance and scalable applications. You'll learn about caching, real-time communication, messaging queues, and an introduction to microservices architecture, preparing you for more complex system designs.",
+        "difficulty": "Advanced Intermediate",
+        "estimatedHours": "72 Hours",
+        "skillsGained": [
+          "Caching (Redis)",
+          "WebSockets (Socket.io)",
+          "Message Queues (RabbitMQ/Kafka Concepts)",
+          "Microservices Introduction",
+          "Load Balancing Basics",
+          "System Design Fundamentals"
+        ],
+        "prerequisites": "Completed Stage 4: Testing, Deployment & DevOps Basics, and a strong grasp of core backend development.",
+        "industryRelevance": "As applications grow, scalability and performance become critical. These advanced topics are essential for architects and senior backend engineers, enabling you to build systems that handle high traffic and complex interactions.",
+        "whyItMatters": "Understanding how to optimize performance and scale applications is crucial for creating robust systems that can grow with user demand. These skills differentiate intermediate from senior developers and are highly valued in competitive tech environments.",
+        "subtopics": [
+          {
+            "id": "st-5-1",
+            "title": "Introduction to Caching & Redis",
+            "completed": true
+          },
+          {
+            "id": "st-5-2",
+            "title": "Implementing Real-time Communication with WebSockets (Socket.io)",
+            "completed": true
+          },
+          {
+            "id": "st-5-3",
+            "title": "Fundamentals of Message Queues (RabbitMQ/Kafka concepts)",
+            "completed": true
+          },
+          {
+            "id": "st-5-4",
+            "title": "Introduction to Microservices Architecture vs. Monoliths",
+            "completed": true
+          },
+          {
+            "id": "st-5-5",
+            "title": "Load Balancing & Horizontal Scaling Concepts",
+            "completed": true
+          },
+          {
+            "id": "st-5-6",
+            "title": "Basic System Design Principles (e.g., consistency, availability)",
+            "completed": true
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1",
+            "title": "Redis Documentation",
+            "type": "Docs",
+            "url": "https://redis.io/docs/",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r2",
+            "title": "Socket.io Documentation",
+            "type": "Docs",
+            "url": "https://socket.io/docs/v4/",
+            "durationOrSize": "N/A"
+          },
+          {
+            "id": "r3",
+            "title": "RabbitMQ Tutorials",
+            "type": "Docs",
+            "url": "https://www.rabbitmq.com/getstarted.html",
+            "durationOrSize": "4 hours"
+          },
+          {
+            "id": "r4",
+            "title": "Microservices.io - Patterns and Principles",
+            "type": "Docs",
+            "url": "https://microservices.io/",
+            "durationOrSize": "5 hours reading"
+          },
+          {
+            "id": "r5",
+            "title": "Grokking System Design Interview Course (Introduction)",
+            "type": "Video",
+            "url": "https://www.designgurus.io/course/grokking-the-system-design-interview",
+            "durationOrSize": "N/A (Paid)"
+          }
+        ],
+        "project": {
+          "title": "Real-time Chat Application with Caching",
+          "difficulty": "Advanced Intermediate",
+          "estimatedHours": "25 Hours",
+          "skills": [
+            "Node.js",
+            "Express.js",
+            "Socket.io",
+            "Redis",
+            "System Design Basics"
+          ],
+          "deliverables": [
+            "Build a multi-room real-time chat application using Node.js, Express, and Socket.io.",
+            "Implement Redis for caching recent chat messages or user presence.",
+            "Demonstrate scalability concepts (e.g., using a pub/sub pattern for Socket.io across multiple instances).",
+            "Document the design choices, especially regarding real-time and caching aspects."
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary benefit of using a caching layer like Redis in a backend application?",
+            "options": [
+              "To permanently store all application data.",
+              "To reduce database load and improve response times for frequently accessed data.",
+              "To encrypt all data before sending it over the network.",
+              "To manage user sessions exclusively."
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "Which technology is commonly used to enable real-time, bidirectional communication between clients and servers in web applications?",
+            "options": [
+              "HTTP REST",
+              "FTP",
+              "WebSockets",
+              "SMTP"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-10-03T05:10:44.235Z"
+  },
+  "git & github": {
+    "title": "AI Adaptive Placement Roadmap — Git & GitHub",
+    "targetRole": "Git & GitHub",
+    "skillLevel": "Intermediate",
+    "weeklyStudyHours": 18,
+    "stages": [
+      {
+        "id": "stage-1",
+        "stageNumber": 1,
+        "title": "Solidifying Git Fundamentals & Collaborative Workflow",
+        "status": "Current",
+        "description": "This stage revisits core Git concepts, ensuring a strong foundation, and introduces essential practices for collaborating on projects using Git and GitHub, including pull requests and initial conflict resolution.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "27 Hours",
+        "skillsGained": [
+          "Git Clone",
+          "Git Status",
+          "Git Add",
+          "Git Commit",
+          "Git Push",
+          "Git Pull",
+          "Git Fetch",
+          "Git Remote",
+          "Git Log",
+          "Git Diff",
+          "Git Ignore",
+          "GitHub Pull Requests",
+          "Forking Repositories",
+          "Basic Merge Conflicts"
+        ],
+        "prerequisites": "Basic understanding of Git commands (init, add, commit, push, pull). Familiarity with HTML, CSS, JavaScript for practical application.",
+        "industryRelevance": "Fundamental for any software development role, enabling effective teamwork and version control across all company sizes and tech stacks.",
+        "whyItMatters": "Ensures code integrity, facilitates seamless team collaboration, and provides a clear, traceable history of all changes, which is critical for debugging and feature development.",
+        "subtopics": [
+          {
+            "id": "st-1-1",
+            "title": "Reviewing Core Git Commands (init, clone, status, add, commit, log)",
+            "completed": false
+          },
+          {
+            "id": "st-1-2",
+            "title": "Understanding Remote Repositories (remote, fetch, pull, push)",
+            "completed": false
+          },
+          {
+            "id": "st-1-3",
+            "title": "Commit Hygiene: Writing Effective Commit Messages",
+            "completed": false
+          },
+          {
+            "id": "st-1-4",
+            "title": "Ignoring Files with .gitignore",
+            "completed": false
+          },
+          {
+            "id": "st-1-5",
+            "title": "Inspecting Changes with git diff",
+            "completed": false
+          },
+          {
+            "id": "st-1-6",
+            "title": "Introduction to Collaborative Workflow: Forking and Pull Requests (PRs)",
+            "completed": false
+          },
+          {
+            "id": "st-1-7",
+            "title": "Resolving Basic Merge Conflicts",
+            "completed": false
+          },
+          {
+            "id": "st-1-8",
+            "title": "Undoing Local Changes (checkout, reset --hard for uncommitted changes)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r1-1",
+            "title": "Pro Git Book - 2. Git Basics",
+            "type": "Docs",
+            "url": "https://git-scm.com/book/en/v2/Git-Basics/Getting-Started",
+            "durationOrSize": "2.5 Hours"
+          },
+          {
+            "id": "r1-2",
+            "title": "Atlassian Git Tutorial - Git Remotes",
+            "type": "Docs",
+            "url": "https://www.atlassian.com/git/tutorials/syncing",
+            "durationOrSize": "1 Hour"
+          },
+          {
+            "id": "r1-3",
+            "title": "GitHub Docs - About Pull Requests",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+            "durationOrSize": "1.5 Hours"
+          },
+          {
+            "id": "r1-4",
+            "title": "Effective Git Commit Messages",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=qcG31yTz27E",
+            "durationOrSize": "10 mins"
+          },
+          {
+            "id": "r1-5",
+            "title": "Git Immersion",
+            "type": "Practice",
+            "url": "http://gitimmersion.com/",
+            "durationOrSize": "3 Hours"
+          }
+        ],
+        "project": {
+          "title": "Collaborative Recipe Book Application",
+          "difficulty": "Intermediate",
+          "estimatedHours": "8 Hours",
+          "skills": [
+            "Git Fork",
+            "Git Branch",
+            "Git Pull Request",
+            "Git Merge",
+            "Conflict Resolution"
+          ],
+          "deliverables": [
+            "A forked repository of a base recipe book (HTML/CSS/JS)",
+            "A feature branch with new recipe additions",
+            "A pull request submitted to the original repository",
+            "Resolution of at least one simulated merge conflict",
+            "Clean commit history for the feature branch"
+          ],
+          "githubBadgeText": "GitHub Ready ★"
+        },
+        "quiz": [
+          {
+            "question": "Which command is used to review the commit history of a Git repository?",
+            "options": [
+              "git status",
+              "git diff",
+              "git log",
+              "git show"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-2",
+        "stageNumber": 2,
+        "title": "Mastering Branching Strategies & Advanced Merging",
+        "status": "Upcoming",
+        "description": "This stage delves into professional branching models, contrasting 'rebase' and 'merge', and introduces interactive rebase for a clean commit history. It also covers 'git stash' for managing temporary changes.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "36 Hours",
+        "skillsGained": [
+          "Git Branching Models (Git Flow, GitHub Flow)",
+          "Git Rebase",
+          "Git Merge",
+          "Interactive Rebase (rebase -i)",
+          "Git Squash",
+          "Git Stash",
+          "Advanced Conflict Resolution"
+        ],
+        "prerequisites": "Solid understanding of basic Git commands, pull requests, and fundamental merging from Stage 1.",
+        "industryRelevance": "Essential for maintaining clean, understandable project histories in team environments, crucial for high-quality software development and agile methodologies.",
+        "whyItMatters": "Enables developers to work on features concurrently without interfering with each other's work and to maintain a linear, readable project history, which simplifies code reviews and debugging.",
+        "subtopics": [
+          {
+            "id": "st-2-1",
+            "title": "Deep Dive into Branching Concepts (branch, checkout, switch)",
+            "completed": false
+          },
+          {
+            "id": "st-2-2",
+            "title": "Understanding Branching Strategies (Git Flow, GitHub Flow, GitLab Flow)",
+            "completed": false
+          },
+          {
+            "id": "st-2-3",
+            "title": "git merge vs. git rebase: When and Why",
+            "completed": false
+          },
+          {
+            "id": "st-2-4",
+            "title": "Interactive Rebase (git rebase -i): Rewriting History (squash, fixup, reword, edit)",
+            "completed": false
+          },
+          {
+            "id": "st-2-5",
+            "title": "Squashing Commits for Cleaner History",
+            "completed": false
+          },
+          {
+            "id": "st-2-6",
+            "title": "Stashing Changes (git stash, pop, apply, drop)",
+            "completed": false
+          },
+          {
+            "id": "st-2-7",
+            "title": "Resolving Complex Merge and Rebase Conflicts",
+            "completed": false
+          },
+          {
+            "id": "st-2-8",
+            "title": "Branch Protection Rules (GitHub context)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r2-1",
+            "title": "Atlassian Git Tutorial - Comparing Workflows",
+            "type": "Docs",
+            "url": "https://www.atlassian.com/git/tutorials/comparing-workflows",
+            "durationOrSize": "2 Hours"
+          },
+          {
+            "id": "r2-2",
+            "title": "Pro Git Book - 3. Git Branching - Rewriting History",
+            "type": "Docs",
+            "url": "https://git-scm.com/book/en/v2/Git-Tools/Rewriting-History",
+            "durationOrSize": "3 Hours"
+          },
+          {
+            "id": "r2-3",
+            "title": "Git Rebase vs. Merge Explained",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=CRrYmX-h0i8",
+            "durationOrSize": "15 mins"
+          },
+          {
+            "id": "r2-4",
+            "title": "Learn Git Branching",
+            "type": "Practice",
+            "url": "https://learngitbranching.js.org/",
+            "durationOrSize": "4 Hours"
+          }
+        ],
+        "project": {
+          "title": "Feature Development with Advanced Branching & Rebase",
+          "difficulty": "Intermediate",
+          "estimatedHours": "12 Hours",
+          "skills": [
+            "Git Rebase -i",
+            "Git Stash",
+            "Git Branch",
+            "Complex Conflict Resolution",
+            "Commit Squashing"
+          ],
+          "deliverables": [
+            "Implement a new feature in the 'Recipe Book' or a similar web project",
+            "Utilize a dedicated feature branch",
+            "Use 'git rebase -i' to clean and squash commits before merging to main",
+            "Successfully resolve a simulated complex merge conflict",
+            "Demonstrate use of 'git stash' to temporarily save changes"
+          ],
+          "githubBadgeText": "Git Mastermind ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary purpose of `git rebase -i`?",
+            "options": [
+              "To merge branches without conflicts",
+              "To apply stashed changes to a branch",
+              "To rewrite and clean up commit history interactively",
+              "To view past commits in a graphical format"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-3",
+        "stageNumber": 3,
+        "title": "Git Archaeology & Repository Management",
+        "status": "Upcoming",
+        "description": "This stage focuses on advanced Git commands for recovering lost work, pinpointing bugs, and selectively applying changes across branches, transforming the student into a 'Git detective' capable of navigating complex histories.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "27 Hours",
+        "skillsGained": [
+          "Git Reflog",
+          "Git Cherry-pick",
+          "Git Bisect",
+          "Git Reset (soft, mixed, hard)",
+          "Git Revert",
+          "Git Tag",
+          "Git Clean"
+        ],
+        "prerequisites": "Mastery of branching, merging, and understanding the Git graph from Stage 2.",
+        "industryRelevance": "Crucial for debugging production issues, recovering from accidental deletions, and managing releases effectively in complex, long-lived projects.",
+        "whyItMatters": "Empowers developers to troubleshoot effectively, maintain repository integrity after mistakes, and confidently navigate complex histories without the fear of losing critical work.",
+        "subtopics": [
+          {
+            "id": "st-3-1",
+            "title": "Recovering Lost Commits with git reflog",
+            "completed": false
+          },
+          {
+            "id": "st-3-2",
+            "title": "Selective Commit Application: git cherry-pick",
+            "completed": false
+          },
+          {
+            "id": "st-3-3",
+            "title": "Pinpointing Bugs with git bisect",
+            "completed": false
+          },
+          {
+            "id": "st-3-4",
+            "title": "Understanding git reset (soft, mixed, hard) vs. git revert",
+            "completed": false
+          },
+          {
+            "id": "st-3-5",
+            "title": "Cleaning Up the Working Directory (git clean)",
+            "completed": false
+          },
+          {
+            "id": "st-3-6",
+            "title": "Managing Releases: Tagging (git tag)",
+            "completed": false
+          },
+          {
+            "id": "st-3-7",
+            "title": "Advanced git log customizations (graph, decorate, stat)",
+            "completed": false
+          },
+          {
+            "id": "st-3-8",
+            "title": "Git Aliases for efficiency",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r3-1",
+            "title": "Pro Git Book - 7.2 Git Tools - Rewriting History",
+            "type": "Docs",
+            "url": "https://git-scm.com/book/en/v2/Git-Tools/Rewriting-History",
+            "durationOrSize": "2.5 Hours"
+          },
+          {
+            "id": "r3-2",
+            "title": "Atlassian Git Tutorial - Git Reset",
+            "type": "Docs",
+            "url": "https://www.atlassian.com/git/tutorials/undoing-changes/git-reset",
+            "durationOrSize": "1 Hour"
+          },
+          {
+            "id": "r3-3",
+            "title": "Git from the Inside Out: Reflog, Bisect (Conceptual)",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=8P7wQ1m0aB0",
+            "durationOrSize": "30 mins"
+          },
+          {
+            "id": "r3-4",
+            "title": "Advanced Git Commands Cheat Sheet",
+            "type": "Practice",
+            "url": "https://devhints.io/git-advanced",
+            "durationOrSize": "1 Hour"
+          }
+        ],
+        "project": {
+          "title": "Bug Hunt & History Repair Challenge",
+          "difficulty": "Intermediate",
+          "estimatedHours": "10 Hours",
+          "skills": [
+            "Git Bisect",
+            "Git Cherry-pick",
+            "Git Reflog",
+            "Git Reset",
+            "Git Tag"
+          ],
+          "deliverables": [
+            "Given a repository with an intentionally introduced bug, use 'git bisect' to find the exact commit",
+            "Simulate an accidental 'git reset --hard' and recover lost commits using 'git reflog'",
+            "Apply a crucial bug fix from a separate branch using 'git cherry-pick'",
+            "Create a version tag for a 'release' state of the project"
+          ],
+          "githubBadgeText": "Git Archaeologist ★"
+        },
+        "quiz": [
+          {
+            "question": "Which Git command is best suited for efficiently finding the specific commit that introduced a bug?",
+            "options": [
+              "git log",
+              "git blame",
+              "git bisect",
+              "git reflog"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-4",
+        "stageNumber": 4,
+        "title": "Introduction to GitHub Collaboration & Features",
+        "status": "Upcoming",
+        "description": "This stage moves beyond core Git to focus on GitHub's specific features that enhance collaboration, project management, and code integrity within a team environment.",
+        "difficulty": "Intermediate",
+        "estimatedHours": "27 Hours",
+        "skillsGained": [
+          "GitHub Pull Request Reviews",
+          "Issue Tracking (Issues, Milestones)",
+          "GitHub Projects",
+          "Branch Protection Rules",
+          "Code Owners",
+          "GitHub CLI",
+          "GitHub Pages"
+        ],
+        "prerequisites": "Proficiency with core Git commands and collaborative workflows (forks, PRs) from Stages 1-3.",
+        "industryRelevance": "Essential for professional software development, as GitHub is the dominant platform for hosting and collaborating on codebases in the industry.",
+        "whyItMatters": "Streamlines team communication, manages development tasks efficiently, enforces code quality through automated checks, and facilitates clear project roadmaps and transparent development.",
+        "subtopics": [
+          {
+            "id": "st-4-1",
+            "title": "Deep Dive into Pull Request Workflows (Reviews, Approvals, Status Checks)",
+            "completed": false
+          },
+          {
+            "id": "st-4-2",
+            "title": "GitHub Issues: Tracking Tasks, Bugs, and Features",
+            "completed": false
+          },
+          {
+            "id": "st-4-3",
+            "title": "Organizing Work with GitHub Project Boards and Milestones",
+            "completed": false
+          },
+          {
+            "id": "st-4-4",
+            "title": "Enforcing Quality with Branch Protection Rules (required reviews, status checks)",
+            "completed": false
+          },
+          {
+            "id": "st-4-5",
+            "title": "Managing Code Ownership (CODEOWNERS file)",
+            "completed": false
+          },
+          {
+            "id": "st-4-6",
+            "title": "Automating Tasks with GitHub CLI",
+            "completed": false
+          },
+          {
+            "id": "st-4-7",
+            "title": "Setting up a Basic Website with GitHub Pages",
+            "completed": false
+          },
+          {
+            "id": "st-4-8",
+            "title": "Exploring other GitHub features (Wikis, Discussions)",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r4-1",
+            "title": "GitHub Docs - Collaborating with Pull Requests",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests",
+            "durationOrSize": "2 Hours"
+          },
+          {
+            "id": "r4-2",
+            "title": "GitHub Docs - Understanding Issues",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues",
+            "durationOrSize": "1.5 Hours"
+          },
+          {
+            "id": "r4-3",
+            "title": "GitHub Docs - About Project Boards",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects",
+            "durationOrSize": "1 Hour"
+          },
+          {
+            "id": "r4-4",
+            "title": "GitHub CLI Official Documentation & Usage",
+            "type": "Docs",
+            "url": "https://cli.github.com/",
+            "durationOrSize": "2 Hours"
+          },
+          {
+            "id": "r4-5",
+            "title": "Video Tutorial: Introduction to GitHub Pages",
+            "type": "Video",
+            "url": "https://www.youtube.com/watch?v=tT8JdI-E_o8",
+            "durationOrSize": "20 mins"
+          }
+        ],
+        "project": {
+          "title": "Open Source Contribution Simulation & Project Management",
+          "difficulty": "Intermediate",
+          "estimatedHours": "10 Hours",
+          "skills": [
+            "GitHub Pull Requests",
+            "GitHub Issues",
+            "Branch Protection (conceptual application)",
+            "GitHub Pages"
+          ],
+          "deliverables": [
+            "Fork an open-source project (or a simulated one) and contribute a small feature/fix",
+            "Create a detailed GitHub Issue for the feature/fix, linking it to your PR",
+            "Demonstrate understanding of code review processes by addressing simulated feedback",
+            "Set up GitHub Pages to showcase a small demo of your contribution",
+            "Utilize GitHub CLI for at least one action (e.g., creating an issue or PR)"
+          ],
+          "githubBadgeText": "GitHub Contributor ★"
+        },
+        "quiz": [
+          {
+            "question": "What is the primary purpose of GitHub's 'Branch Protection Rules'?",
+            "options": [
+              "To make branches private and inaccessible",
+              "To speed up the merging process automatically",
+              "To enforce quality checks, prevent direct pushes, and require code reviews on important branches",
+              "To automatically resolve all merge conflicts"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "id": "stage-5",
+        "stageNumber": 5,
+        "title": "GitHub Actions - CI/CD Workflows",
+        "status": "Upcoming",
+        "description": "This final stage introduces the student to modern DevOps practices by leveraging GitHub Actions to automate software development workflows, from continuous integration (CI) to continuous deployment (CD).",
+        "difficulty": "Intermediate",
+        "estimatedHours": "36 Hours",
+        "skillsGained": [
+          "CI/CD Concepts",
+          "GitHub Actions YAML Syntax",
+          "Workflows",
+          "Jobs",
+          "Steps",
+          "Runners",
+          "Event Triggers",
+          "Using Marketplace Actions",
+          "Basic CI (build, test)",
+          "Basic CD (deployment to GitHub Pages/artifact)"
+        ],
+        "prerequisites": "Solid understanding of Git, GitHub collaboration, and a basic project (HTML/CSS/JS) to apply CI/CD to.",
+        "industryRelevance": "Highly valued skill across all software development roles, as it automates testing, building, and deployment processes, leading to faster and more reliable software delivery.",
+        "whyItMatters": "Reduces manual errors, accelerates the development cycle, improves code quality through automated testing, and enables rapid, consistent deployment of features and fixes to users.",
+        "subtopics": [
+          {
+            "id": "st-5-1",
+            "title": "Introduction to CI/CD Principles and Benefits",
+            "completed": false
+          },
+          {
+            "id": "st-5-2",
+            "title": "Understanding GitHub Actions Components (Workflows, Events, Jobs, Steps, Actions, Runners)",
+            "completed": false
+          },
+          {
+            "id": "st-5-3",
+            "title": "YAML Syntax for GitHub Actions Workflows",
+            "completed": false
+          },
+          {
+            "id": "st-5-4",
+            "title": "Creating Your First Workflow: 'Hello World' with a simple script",
+            "completed": false
+          },
+          {
+            "id": "st-5-5",
+            "title": "Setting up a Continuous Integration (CI) Workflow for HTML/CSS/JS (Linting, Basic Tests)",
+            "completed": false
+          },
+          {
+            "id": "st-5-6",
+            "title": "Triggering Workflows (on push, pull_request, workflow_dispatch)",
+            "completed": false
+          },
+          {
+            "id": "st-5-7",
+            "title": "Using GitHub Marketplace Actions",
+            "completed": false
+          },
+          {
+            "id": "st-5-8",
+            "title": "Building and Publishing Artifacts",
+            "completed": false
+          },
+          {
+            "id": "st-5-9",
+            "title": "Introduction to Continuous Deployment (CD): Deploying to GitHub Pages or a simple hosted service.",
+            "completed": false
+          },
+          {
+            "id": "st-5-10",
+            "title": "Workflow Status Badges and Environment Variables",
+            "completed": false
+          }
+        ],
+        "resources": [
+          {
+            "id": "r5-1",
+            "title": "GitHub Docs - About GitHub Actions",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions",
+            "durationOrSize": "2 Hours"
+          },
+          {
+            "id": "r5-2",
+            "title": "GitHub Actions Quickstart Guide",
+            "type": "Docs",
+            "url": "https://docs.github.com/en/actions/quickstart",
+            "durationOrSize": "1.5 Hours"
+          },
+          {
+            "id": "r5-3",
+            "title": "Introduction to CI/CD with GitHub Actions (Video Series)",
+            "type": "Video",
+            "url": "https://www.youtube.com/playlist?list=PL35XF06mUf3994eWc_v04a0Jk_0f_x31d",
+            "durationOrSize": "2 Hours"
+          },
+          {
+            "id": "r5-4",
+            "title": "Learn YAML in Y Minutes",
+            "type": "Docs",
+            "url": "https://learnxinyminutes.com/docs/yaml/",
+            "durationOrSize": "30 mins"
+          },
+          {
+            "id": "r5-5",
+            "title": "GitHub Actions Marketplace",
+            "type": "Practice",
+            "url": "https://github.com/marketplace?type=actions",
+            "durationOrSize": "2 Hours"
+          }
+        ],
+        "project": {
+          "title": "Automated Web Application CI/CD Pipeline",
+          "difficulty": "Intermediate",
+          "estimatedHours": "15 Hours",
+          "skills": [
+            "GitHub Actions",
+            "YAML",
+            "CI/CD",
+            "Linting Integration",
+            "Testing Integration",
+            "Deployment Automation (GitHub Pages)"
+          ],
+          "deliverables": [
+            "Take a simple HTML/CSS/JS project and create a CI workflow to lint and test code on every pull request",
+            "Create a CD workflow that automatically builds the project and deploys it to GitHub Pages on every push to the 'main' branch",
+            "Integrate at least one Marketplace action (e.g., for code quality checks or deployment)",
+            "Ensure workflows trigger correctly and provide clear status badges"
+          ],
+          "githubBadgeText": "DevOps Starter ★"
+        },
+        "quiz": [
+          {
+            "question": "In GitHub Actions, what defines the sequence of tasks that run when a workflow is triggered?",
+            "options": [
+              "Repositories",
+              "Triggers",
+              "Jobs",
+              "Runners"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-10-03T05:20:43.764Z"
+  }
+}
