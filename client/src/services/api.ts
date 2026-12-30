@@ -1,4 +1,4 @@
-// API Service Client for PathFinder AI
+// API Service Client for SkillBridge AI
 import { Student, Skill, RoadmapStage, Project, MCQQuestion, ResumeData, Job, CollegeAnalytics, Mentor, UserRole } from '../types';
 import { Candidate, CandidateStatus, JobDrive, JobDriveForm } from '../types/recruiter';
 import { fallbackCandidates, fallbackJobDrives } from '../data/recruiterFallback';

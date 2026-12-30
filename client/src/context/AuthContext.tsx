@@ -41,7 +41,7 @@ const initialCodingProfiles: CodingProfileHandle[] = [
 const createInitialStudent = (email: string = "", name: string = ""): Student & { codingProfiles: CodingProfileHandle[] } => ({
   id: `std-${Date.now()}`,
   name: name || "Student",
-  email: email || "student@pathfinder.edu",
+  email: email || "student@skillbridge.edu",
   targetCareer: "",
   experienceLevel: "BEGINNER",
   studyTimeMinutes: 0,

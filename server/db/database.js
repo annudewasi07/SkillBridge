@@ -13,7 +13,7 @@ const db = new sqlite3.Database(dbPath, (err) => {
   if (err) {
     console.error("[Database Error] Failed to connect to SQLite database:", err.message);
   } else {
-    console.log("[Database] Connected to Pathfinder SQLite relational database at:", dbPath);
+    console.log("[Database] Connected to SkillBridge SQLite relational database at:", dbPath);
   }
 });
 
