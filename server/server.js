@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
+const fs = require('fs');
 const path = require('path');
 
 dotenv.config();
@@ -88,10 +89,21 @@ app.get('/api/health', (req, res) => {
 });
 
 const clientDist = path.resolve(__dirname, '../client/dist');
-app.use(express.static(clientDist));
-app.get(/^(?!\/api\/).*/, (req, res, next) => {
-  res.sendFile(path.join(clientDist, 'index.html'), (err) => err && next(err));
-});
+const clientIndexPath = path.join(clientDist, 'index.html');
+if (fs.existsSync(clientIndexPath)) {
+  app.use(express.static(clientDist));
+  app.get(/^(?!\/api\/).*/, (req, res, next) => {
+    res.sendFile(clientIndexPath, (err) => err && next(err));
+  });
+} else {
+  app.get('/', (req, res) => {
+    res.json({
+      status: 'online',
+      app: 'SkillBridge AI API',
+      health: '/api/health'
+    });
+  });
+}
 
 app.listen(PORT, () => {
   console.log(`🚀 SkillBridge AI Server running on port ${PORT}`);

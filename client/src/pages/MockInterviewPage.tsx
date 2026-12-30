@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  API_BASE,
   submitInterviewAnswer,
   startInterviewSession,
   getNextInterviewQuestion,
@@ -345,9 +346,13 @@ export const MockInterviewPage: React.FC = () => {
     setIsTranscribing(true);
     try {
       const audioBase64 = await blobToBase64(blob);
-      const res = await fetch('/api/interview/transcribe', {
+      const token = localStorage.getItem('pathfinder_token');
+      const res = await fetch(`${API_BASE}/interview/transcribe`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          ...(token ? { Authorization: `Bearer ${token}` } : {})
+        },
         body: JSON.stringify({
           audioBase64,
           mimeType: blob.type || 'audio/webm',

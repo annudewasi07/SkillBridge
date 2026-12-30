@@ -2,7 +2,9 @@ const sqlite3 = require('sqlite3').verbose();
 const path = require('path');
 const fs = require('fs');
 
-const dbPath = path.join(__dirname, '../data/pathfinder.sqlite');
+const dbPath = process.env.SQLITE_DB_PATH && process.env.SQLITE_DB_PATH.trim()
+  ? path.resolve(process.env.SQLITE_DB_PATH.trim())
+  : path.join(__dirname, '../data/pathfinder.sqlite');
 const dbDir = path.dirname(dbPath);
 
 if (!fs.existsSync(dbDir)) {
